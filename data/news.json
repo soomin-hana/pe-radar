@@ -1,6 +1,112 @@
 {
- "updated_at": "2026-12-07T07:46+09:00",
+ "updated_at": "2026-12-08T08:00+09:00",
  "items": [
+  {
+   "date": "2026-12-08",
+   "title": "LB PE, LS파워솔루션 592억 추가 회수…잔여 지분 37%",
+   "summary": "",
+   "source": "뉴스톱",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LSXdDeTd4c3BTMlBmNGhUQ2dQTmtZcENtRTJnd1ZWYzJFTFV4Z2hnODVxUkFhQjlPQmU1NkMyQWx0RFNjRlFsRHhMQlphQkIwN1IyaDJiV1N0eEdaNFE?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "[M&A 캘린더][12월 7~11일] TPG, 롯데렌탈 공개매수 대금 결제 : 네이버 블로그",
+   "summary": "",
+   "source": "Naver Blog",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODJzd2JPcG1NTHBxVWE3amlObVE4MHc1cldaUWpiLVI4UzdOMzZEeGtSdDNDeXR0RmlnRHE2cXZrOENKT01Id0Y2ZVR0Rjh1eE1pa0F4MmFSdFZpQzNBSUs0R0d6ZV93OVpKdjM4VEJxa1pkRVo4Vy03SDJSOXVDWk43blZQSkFNamtGeTZobw?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "K뷰티 열풍에 역발상…원료에 1000억 태운 이음PE",
+   "summary": "",
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9USFZWaHRhcHppWG03YUpYbzdmdEdURXdDWlVON0pLeERKZ1hyUVJCdUJfSTROM1lGU01xZ2pzY1NxTzItc1RtcG8zQzk2eE0?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "이음PE"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "브라이트뷰 홀딩스 대주주 KKR, 보유주식 2153만주 전량 매각… 회사가 1000만주 자사주로 매입",
+   "summary": "",
+   "source": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PcGltY20wNkhHTTIxWDBSMTZMNzVLN2hsRGc4QkhOdFhvYlNFc1ZvMGYtSWhQcGZFZHV2bUZzMEpXMHhtYTUxdVRfQVpYX2tRMEdRaURlUjdta0FSbll1MnEyamhiczQ0N3hXbUlyN2Jhdw?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [
+    "KKR"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "매출 3배·기업가치 4배…오너·PEF 협업이 만든 알에프메디컬",
+   "summary": "",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUkFkUUVBbUZBdnFpYWVrWHFyaGlrUS0xc1BkOG1rUExUQm56UHBuRENxZ3EzdkNoeHRoWXhEektRWHdYMmcwRzZTYzdqS0FBN05MWGtzc0dZb3IyMlBfRFlHekpHSW1O?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "TPG, ParetoHealth 65억 달러에 인수 협상 중 - Bloomberg",
+   "summary": "",
+   "source": "Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZUkwM2pxRjlEMHMtYTJNNUhGX1RTTlpBMXIzUjFFeEtmejczWnotM0l0dlZ3UVhuR3hISkpzRTlnaUxNOXI4X2VWSVZvbVhpZ29qdFlGMmxwVG10eVc0eVVlSVp3cUlDT2tKckFneFJZU2RGeDRZ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "“AI·반도체는 위험”... 국민성장펀드 4조 받은 PE업계, 메자닌 발굴 중",
+   "summary": "",
+   "source": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWJpendDUDhCTjdyRldnSjQtcWFBUTVfb21pellPVXd3VE5FQkN4RGdYN2t1TnRXU2xsNUp0WEY1SzB4SEZpM3NwMFZVQTVtWDRKTUR5X0pkY0UwbFNYRm5KWTJHTHFIemZhZ0xEVEZocW9zN3VuUXNrbWR3TTZuWElvSlJDUHPSAZsBQVVfeXFMTWllR2hybDdlUzRDbm9jeVIyakxYNFBZY1E5elF1TnFTd1NfUTdxS1hEUVVxaVZOM2JNMzBRVFYzZEQzaUFuWGpjcXMwdjBnal9EQ3VuWVhKN1pwZlVkQWNoZnRSeXRDeGNtNUtWTnZaX1UxTFRhZkd0SGZNSkRJYUxHRlN5ZGpDTjhEdlBGUWNwTlExWldseVhuWFE?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "title": "칼라일이 투자한 아벤록, 캐나다의 아티스 익스플로레이션 인수 예정",
+   "summary": "",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tNlBaZk9IS1RCeG5sdl9sTzAwZHROcGtfX2lsRlk2ZDdyYW0xeDNlaURHUjIxUUd5WS13TTVaZGNFcTJoTnRBU0xoaklCQ3dudmstV2FqbXlZOWtQeHJEYy1qUU83WjV3MjdiRmNFcWRKcXFtbFQ1dA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "칼라일"
+   ],
+   "auto": true
+  },
   {
    "date": "2026-12-07",
    "title": "차입매수 제한까지…PEF 투자 전략 변화 불가피 [의무공개매수 갈림길③]",
@@ -74,6 +180,757 @@
    "pe": [
     "우리PE"
    ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "인수 때보다 불어난 빚…모던하우스 9년째 ‘차입 굴레’",
+   "summary": "",
+   "source": "서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vV1JYWHdwdjRLdkFOdWU1T0lTeVRTekhGYnI5T1paazZDM3Y1UllrNEZBaDZ1SnZqaGVSZzlwWUVhd0l4X3lia3J6QjZ0cFRQVzctdlpiV3VEVXlISHNLNmRHNGE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "대전환위, 유진·다올證 공개 저격…인수 불확실성 키웠다",
+   "summary": "",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBReVo3Q0UyOUJ6RUQwMmtrbzBXU0ozNzhxeHJuQU5Td1htb0t4VVVnS2ZaLWJjazRJMS01TXh4SlpNampPMGdvQ012WnVycWRXX1E?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장대전환위, 유진·다올證 인수 방식 공개 저격…\"대주주만 웃돈, 일반주주 소외\"",
+   "summary": "",
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1c0X19TeHdiNjlETW1FTEFtT1lLcHVjVDJteGJUYjNtczNKcWk3N05ncGtuVGQxMl9xZ3Z4OW1jMWJaWFlCUms5MkFqZ19pcjNLYm9tc3hQQTZkXzFkVk1fYlBlUDVxN0YwMHlkQVhfZ0tEWi1uSDNuLXRvdklfc1Nra0FSdnhuSngxQTdR?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "파라다이스, 메종글래드 인수에 500억 출자…펀드 활용",
+   "summary": "",
+   "source": "뉴스포스트",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aVEQ4akU5aUtZQl94Yk9LODNEOU9YZjFiM3c1S3lXVWg3UTZKMG1CUklWWVRxTHNMSXBOT3NqcGdRQWlteWpTSjdEM25uNWRtb09sMDdYSGV2Vjc3NVFDUnN2NDF0cVQ1Y2c?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "중앙일보 인수 실패한 OK금융, JTBC 인수전 뛰어들었다",
+   "summary": "",
+   "source": "미디어오늘",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVzgyOUE3NUlYOEpMbWdXckN4WlRHRTdPMm1FTnVJeUc1U01ROVYzVDd3THRnZ0N3RDBVVEREdG5RQTA5aHJFNFNnWC1FekZ5bEtzSkJfTGwzR3oteERPdUEyZkRCYjFNSjBva09hWVA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장위, 다올 매각에 “주주 불평등 막겠다”…금융위와 온도차",
+   "summary": "",
+   "source": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83dklxT1VOZlV6Ry1rUTE3UmxrdERyZGZvM3plcklLdmgtSGE1VW1IZm43NEd3eDN3VEZnMkhpdDg3dGNUaDJVMmhyQ0xZV1A5ZjhnS004TF9vX0l2akZZNzJFS2xCcjA?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "김창수 F&F의 테일러메이드 인수 갈림길, 주주는 반대하는데 '타이거 우즈 브랜드'는 매력적",
+   "summary": "",
+   "source": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96ZTlHaFUzVVlGZWxfMzVyZXZyQXdLOUQtVVFEMThCdy1CUUptbHhrVzJUejYyNW0yV0J5REJKT0ZBQkVCcE0xT2gzTzFqVFNwa19TRUY0Vmo5SFZvSEV0S0tvZW9qZFFSaDFYS2h3MTc0MEU?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[오늘의 경제] 홈플러스 인수해도 살아날까…부동산 개발에 기댄 '불안한 회생'",
+   "summary": "",
+   "source": "뉴스버스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLazdMZ3JJeEFnYVJQZ3lkYWlxODkyUDlFTkh3WDlCRDJOeGRsRFNRT2g3dEF2enlsN0FQd0VUbUtna0h0R1pnUHRaTGpiYWwxY3NYWktxWHJCeGZFR2NRalVaWU9VS3djWEHSAW5BVV95cUxOQi1FYWRnMmhhMWRzRjl0andZb3BpUXUtdF9jaV9uMUJJM1NadkJ3di1KMGh6VXpCQzU0Um91M0lmVTFkc28wazEwamItY0drWGRxYVFFYzEyYzJ0YTBla0haRzYwNmV1UjloT0ZYUQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "신한금융, 계열사 대여 반토막…신종자본증권 인수 3배↑",
+   "summary": "",
+   "source": "팝콘뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiemJJb2Z2YXVkdG1nb05QX3p1NWJSdHV5b25pcXVvSlcxVVlkX0RMb1pSdV83blYyYUE0M0RfQlBOdUdpZHJ6R1JPX0YwSkZuUmQyZV9MY0o5c3lfZjRXaGVfQndpVkpTaVdNaHdn0gFyQVVfeXFMT1NMbUZuX25HQ2FRRWxLX0lUTmlmWlFYTDVobnpsdGpPbHlxVHhCeEdvNWJ2Y3FFQ3NVdVBQQmxDRXdEMTV3aEtUNkdSVWd1OHhOWG1Nalk4TnIzTkFuelhKUy1kbUlkYUhEQzFwMmlzZW1n?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "기업은행, KDB생명 인수 검토… “확정된 건 없어”",
+   "summary": "",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Za3I5aEYtd3g3Wkc4dGV1R3JNX0l1Qmo3dlFGbk0xTFVqdlhPRDhjTm1wOTBDTnZTQ2d0b1k3dzlWLW1RS3o5TU1JN0JQYnYtdDQ1U3duOElkZTFKMEo5TkI4bWpQeXBFMXVXT3YwWm3SAXRBVV95cUxPRDBQZkxvX1hXYmVyMHFodjloa0tkRnRQYThwdjJvRjluT0ZGU1R4Z2FrVXNPNXhYLW5vVjZmdk1vMGtVMU9KdTdNcDE5d05LVWJsTTRadjhGVEVHdXFRaUhrNzNSRFJ4aUJoVndLeVIzOVRVcw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "출범 나흘 만에 다올證 인수에 쓴소리…자본시장委 첫 공식 입장",
+   "summary": "",
+   "source": "조세금융신문",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VS0NIWnRJSlBPcXJCRjlLRjV5SzZaZmVmZE5ZeHhfX1N0OUV2RnNfbUVwdzk5R0tqVG5JUUxMaXZ1Snc4RUZrZ0JqVUxOb285M1lucjRnTzFZVmhCcnJvVGFadw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
+   "summary": "",
+   "source": "https://www.thedailyeconomy.kr/",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
+   "tags": [
+    "신규 인수",
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "다올證 매각, 일반주주 형평성 논란…유진證, 인수 조건 유지할까",
+   "summary": "",
+   "source": "스트레이트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CWkZUZUpLejB6d0RrdFlZVl9BX0I2WE53NDNVVEN0X1VwTERPaXJjVkY4MXRkNXRPRjVvMm9IYVNvTGNqMUExTE5ua1FVdXVFaHczbHh5eUxISkp6QmhIeEk2bjc3NHUyVTFzVUtNbHVwOWPSAXdBVV95cUxQeXNWUVQ3cm9VYXFjLWZkT2lac1dPbU9Ubk1uLXVzWkVpaE5MNkd6aHcyT3VadmNjUGpJT1NUekdudWV1T21JVXVpdmI1dkx4YjFZdkVaRXBmYTJPVnNFN0VFM3Z2Z0htSTBnQUZneXhGQ05iM0NvSQ?oc=5",
+   "tags": [
+    "신규 인수",
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[IB탈탈털기] 9000억 인수 제안받은 홈플러스…정작 급한 것은 ‘돈돈돈’",
+   "summary": "",
+   "source": "뉴스워커",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wX2pWcnlhTlMzZk1IUnhtMnBwb2NTR0U5RkxKbmlVb2Fwdkc5X1Q2NHJnTTlBRHFHZHBqYlppWTI2VkhONGVyNWRvRHU4YUhrdEREM0w1VTc4dzY0VzJXZG4yMS1odTE1RS1oNEZTMlk?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "BKV, SM Energy 인수 자금 조달 위한 4억7500만 달러 유상증자에 주가 하락",
+   "summary": "",
+   "source": "Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54YmZ1TFZoaDNUeld2ZjFRWE1zMXYtQ0xYSFhkMGNNRGFQLVk1d2cyWW45MEhxNW5OTjJvdXF4RF92UXRzN2ZQdWwxbDJJTjVKZ29PMTN2dWc5THVwLVZrQmtuOXBQUkg0T2pxUVhMTHE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "속도 내던 보험사 M&A… 뚜껑 열어보니 곳곳 암초",
+   "summary": "",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Jd3dkVFdlTDZiSFRtNWVWWHN0MTc0c2p4R192cThOclRrRm9uMjVSSTYxeEp4eC1mRE5DVU91Z3Y3NWxaYjZtV3lYX3ZXanlBRzJOTGdiM2wyTG5NUjVKRlVhazlVTnlIMGxrQWJNRjbSAXRBVV95cUxPaVhLOVJvOEt5V083UjdwZTlZZTQxclViS3BreEZCUjhHOEpDSzMyUEdSR2F4SVgzc3REM3k1UVRRdVVNMHh3SVV1RDFTeGhrb1l3NVNLX184STU3UmYxcVVseS13Y1hEa0NYZHBIODhpTUNYNQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "유진證 “다올 인수, 모든 주주 권익 고려”…공개매수는 미정",
+   "summary": "",
+   "source": "뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15TFJTTzBSVzI4Z0NRdEJnd1QwX2lVbHB1OFdGbmw1RU00ZkhjWVRJb1M1UUZOV0MyNnp5WHNtekp5aHdfZ05vWThQa3ItMTN3MmtoLW5iUUwyS3Q5dlhPSGVUWmtkN2ZYenJYVQ?oc=5",
+   "tags": [
+    "공개매수",
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "“5000억원으로 충분할까”···기업은행의 ‘KDB생명’ 인수에 남은 숙제",
+   "summary": "",
+   "source": "시사저널e",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mc0lydFVnVTdJV0ZfdEZsakVvd1dMdkVXZHp4NUo4RzdYb3dvV0dKVS1kUzNfcGVsSTAyTVJhLTdEUWZxcERNNnFWSkFNQnFLaTEtd25lQVJjRHJ0Nkp3ejlRSFFURHBGSDg4MDJ0Q1Rzd9IBdkFVX3lxTE1kLTZRSTY2WVlkcTg1a2Q0OS1seGF1OUNzNTRyZ0NSQzBGdm5CRjFDdTRSX0pURW8ybUw2Tk14ZmpLc1haYjVGbXhIanZrX2FZTlh5b0xyS0VWcVpWYUpOZEVhTjZnSm84eE00TlBjbUxrbmFMVHc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "기업은행, KDB생명 인수 검토 공식화…확정된 바 없어",
+   "summary": "",
+   "source": "시사저널",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3MnVOV1AtbUxYblhxZ2ZnYmNQOHIzTFdVRG1OS3gyZm84MEJWbUpmNmc3M1B5UTl4cGZtWml1LURDRjlEbW1WbmljTnB5MjB4TUNIbG9pTXlBdjYxVC1uZElrZWYwb3pOSXFoMm4xMNIBc0FVX3lxTE1yMkk1ZzBGemNGNjFTSXp2VmhuY1F6a2diY05lTW9VZ2lRZlVvLXhxUGpDR3RLRU16S0IzMlBGZXZEcXpGc3FtdTF6Nzg3TGc3UGdCcXNxRlZJQXlTWTVld3dwdTE5Rm5uaWVOT0hCMmRHUFk?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "기업은행, KDB생명 인수 검토…“확정된 사항 없어”",
+   "summary": "",
+   "source": "뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LN3kwN2pWLUpqVC1hVTJOVnpXb1JKTjhhcldaRUVtNTBoNTRXM01wLXkwWE1tcm8yQkJEY3RGcjBqd0hQV0VKQzNpZUNkbTF6MWFkZ2lqaUFXR1diMkwydFJ2anFDN0FrNjFRbA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "12년전 경남은행 인수 땐 '독립경영' 약속, 12년 뒤엔 '합병' 딴말…경남도 '지역사회와 도민에게 피해 전가해선 안돼 '",
+   "summary": "",
+   "source": "매일신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZkk5bXZIb0dwRzYwWjhMaDhCTHpTdl83Sm80Q2JUTXh3czJPcnpIVHBxXzJibTZvZ0djbjBvTFJCN0R0M0dQZDVYNVJVNTJReXdoZGhXY0d2bjhwaGhlNVhB?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "경남도, BNK에 “경남은행 인수 때 상생협약 지켜야”",
+   "summary": "",
+   "source": "천지일보",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16U3JQUFNUd0lCbVg2U0R4a1dGZEg1dWpmbkp1WENFcjNPeFFhUDI2Z0U1S2pibEM2TnAwVkVKTExuTVJ6N2JkWVVkUlZ6bENPUVZNcVdKTkRSWUdWNHJHcUg1ZDVpMEN5cXc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[기획] 다올 품는 유진증권, 인수 자금 ‘현금 지출’ 괜찮을까",
+   "summary": "",
+   "source": "더리브스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcVBOeWdFYXJndEFUMG1oa1JqT1ZIZXB4aWd6Wm42cUxuS1Q4SEVqZ2ozemdEcThabHQyMG1GQzE5QlBudUFVQW41Q3Jjd0lySjdacGRYcERjRGxpZE5tdUtoazBGb3NDc3VJ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "이재명 자대위 첫 타깃 된 유진證…다올證 인수 조건 재검토 시사",
+   "summary": "",
+   "source": "뉴스퀘스트",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1YlV2LUVLS0RpNzR1ZUw5LWRqSDdqNzZadnJfLTQ0bU5xQTZpaGwzRlBRVThTYUlLZk45QWFrU2hGN2RDb0s0a3JrZHBaTmI2STJObFJQR3FhenFkTGtaVEg5c3Y4cFNxUWlxaUFQYw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "한국카본·태광산업, 케이조선 인수에 재무 부담 가중",
+   "summary": "",
+   "source": "팩트인뉴스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51NFpBdjdkRjJJRkNUa2tnSVEtT0JMNkxsNUM1THgwaWl6RlRucXZ0Unpqelo3Mjc1cVVHc2VsMWpOTEp1VXNUZk1hVXpWb1pWdkNfQzMxMmRzXzVzVzFJZU5MR0ViaE0zb3VhZFdHM1DSAXRBVV95cUxNRG5qd2RWQ3llUkc2MGZoSzZIb1ZnclhZcU9kekNCNU4zOE15WlJWM0hnY0owTmU1bmY1Rmtlb3hUWXZESHNndExTTTUxTjQ0aWRsMzZNQ1QyNlpaN25sTHhXX0JSYzNtLUpaTUtZeS1idUluMQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "기업은행, 7번 매각 무산된 KDB생명 인수 검토…\"미확정\" [공시pick]",
+   "summary": "",
+   "source": "조세일보",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02V2U3MGdDbmk5U0lLVFk1YUlSR0lQSnlkQlByc1QxRWxteEVxdGh0YXdybDNIY2lEUjJFeFM1T1R0VWJmUUZXZUp5WEFkVjdjQkt1ZlBHZTZOT0FkeWdV?oc=5",
+   "tags": [
+    "신규 인수",
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OK금융, 보험 이어 JTBC 인수전까지…계열사 자금 여력 변수",
+   "summary": "",
+   "source": "파이낸셜투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSWl4aVJTMUUzcGVZbmZ1emk3RExkX0tCeTVFSERWc3JsT0R3TFhUTTg5aXhLMkNVTEFsT3lnU1d5akV4QmZYY2ZIek4zdTBPOS1RM1JtV1F3b3VsRzh3ajRMZFhqdndtRmfSAW5BVV95cUxNVk11TGl5RE1iUmgyaFVodDBYMFR6N0dNYkRpYlNfa1AyV2F4dWpTNm1IdGxQTUVYVDlfTzFPYU9MMkN5TEw4cTJtNUgwSmZ0aHhTUHpKWldha1B2MjFHbm1NLXJOb04wMDFzSmo5Zw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "IBK기업은행, KDB생명 인수 검토 공식화",
+   "summary": "",
+   "source": "메디컬투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14b19UWmZMNjF6MkE3WkNLUjV2aFhyaGY2LUhtaHktTlAyN1BodXgyekFSTmpKN0Q4RHZrQTlkLTdPdmk3VExXbHhFNkNIbkx2cVJ1cldCZFZQQXFadU83V2M0UmZ1RHRlb0J6NQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장대전환위, 유진證 다올 인수에 쓴소리…”일반주주 보호 미흡”",
+   "summary": "",
+   "source": "팝콘뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CRXZoa3hmY253NDJlYXUtYWZHVzZNc0YtRXFHMmdhVVBhLWgzTzJYZml2c1VuSm5aVktFM3E2dG1mOVMxa3NLLTdaVXhiTl9vVXpxYy10MkZIT0s1VUpMRnl4Y1J4dDdGNVdkVnRn0gFyQVVfeXFMTXVQVzhvWW5ZcjB5Yy1UV3YwRDdYVHh1bkl3TE16WG90LWo2RHl1VzItcGxabEQwWVFlN3VnZVF4Q3N1RWVWV3lWUlFBM2kyZm5iUXBzTURPd0Y2UGhqNkUzNFZfVkFJMUd5aUFZcl9WelZR?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "IBK기업은행, KDB생명 인수 검토...한은 '7전8기' 성공할까?",
+   "summary": "",
+   "source": "세정일보",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWE9Ubzctb3VhYlg1RnZBNUFhMG4tSkhTNmxZc19LSkFBTG5JWW91eFpfMnRmbnZzRmxiRmNtaDFrQ3A5TkdDeTdzRDNiNVdreTJaQVJnVEtPQ0pveHZGNHdWd1ExX3VENDhZSQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OK금융그룹, JTBC 인수전에 참여…본입찰은 1월 15일 마감",
+   "summary": "",
+   "source": "파이낸셜투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcENfZ0l5RlNObkgtOXVfNHBYYVc5YW54djQxdjlTWGZTWEI2MnZic1ZkT1dHbHJ5Y2FZOGhNcTdXWjFUbGNkZkZZTmRBSGI4bnlhTXZMWm53TGgwT3E1VkpuaE4teXR3T0HSAW5BVV95cUxNNGpLeTBxUndrWGF4VVBNSk1rOWk3ZG9VemJIYnVjdnVQY1ZTUnFfNms4QjE2dEctSHVYT216RE5ITFpmMWVrdm9vN0ZScmVwcmZoYkxHcGxzbENBcWQ1UDhfNWpJZ3lWdnd4bXZIdw?oc=5",
+   "tags": [
+    "신규 인수",
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "이수, 이수앱지스 유상증자 참여해 신주 620만주 인수 : 금융",
+   "summary": "",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TVVZWZnEydDhwM3h0YXhFcnhLTC1WRng2UXNQNGlNbzRuY2VoUDRCSEFueTZsU1owZVlBeE1ZaVFzOXVGRjVPcTk1WQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "IBK기업은행, KDB생명 인수 공식화⋯비은행 사업 확대",
+   "summary": "",
+   "source": "엠투데이",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZ0ZJNm1yX3hLYWQwSlNYVVR5VEJCdWpyWXNBNFZ3TVlLbHh4Q21WZmROdDhTRXh3eUxVNDVCZUhzZDNpcjZZTWNrRkhUZjZaZlJZV2ZzMXRlM0lOc1VlZkh2N2xKSDljYjNRRlZDcw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "첫 메시지부터 유진·다올 M&A 겨냥한 자본시장대전환위… 딜 성사 변수로",
+   "summary": "",
+   "source": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmN0dzVDSHZGTG16TWc3YXE2S3Z4T3dwOUIySUs2T0tpOGZqcDMzSm1NaTV1NFczZ3V1UlFnTkNaSUxib3p1Qk82cXlwT2NiSXhrOWVROWpkdUd3aHZiV1A1bFdBS2lNMVdpUXRVcE0zWEZwX2FRQXlVczV1S1JoRU1Qbm5MZy1F0gGcAUFVX3lxTFBpREFhUUFNcV82eTNLQUlVaE5uYXVIMGEwLWFTVzdIMTlxV0pmdVNhbl83bUVnZjZ6ZjNzYThpeHFldDZNbC03d25iM2ZFMm1fWlFQUl9PczNmSGRhRGFQVUotZy15Q2g1NGtEQkZPR01HZDVRSWdnOS1yR3o1Tmw5S292Vk14OHZWYk5SajNLdlIxRllFX2t1SGp1SA?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "유진증권, 다올 인수 조건 다시 살핀다…일반주주 보호 강조 : 금융",
+   "summary": "",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUm5Ld1R3Y2t0aXFSQmhmQkJqNENsWjdiSWtnRnlhWDB6cnpmalFjM3NneTBKdG81VFQ0cm5pY1RXdlZweDJfWW14MA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "유진證 '공개매수 미정'…다올證 주가 16.33% 올라",
+   "summary": "",
+   "source": "스포츠한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhTDdQdk9zLU9xMElXQ3loMzN3OXRqMllWOTBPR21BQmUzWHdrOFFDTERrMnV3VDZ2NkI1S1BvRk9XM1JELWc2MVlzcnNkaDBHOGFFZGJwZEN0blJaRTFFUkpabllsZGVmcG9MWHZEWTDSAXRBVV95cUxObjVPNW5mVUZaNi14X2RyOF9NeElsWlA0MmNkMlpzSFNjUTlPUzlIMlNILUxIeUJfX1U4QTRULURvQVVfdzZtMWtsc1p0WVZOVGZfTE1lUXdEei1zTUpBZmdaYW5wa1MtZ251WVdQaFlvd3p6Vg?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "BKV 코퍼레이션, SM에너지 텍사스 자산 20억달러에 인수…브릿지론·신용한도 연계 조달",
+   "summary": "",
+   "source": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBISUVXRlNrUVU1akxZSGdiTU4ydXlLcUlUN1ZjWV8wRWt5b1ZOZEdYV19oUnNlUDlMb280SXA5UUluaFNtLXFuZzFiTk9QUmlJV25obHlVQ2gxQ1c4YTFaR2plY3BqV1ZWZ0oyTVB0RWxZU0E?oc=5",
+   "tags": [
+    "브릿지론",
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "신생 사모펀드 레디스파트너스, 반도체·이차전지 장비업체 TST 200억원에 인수",
+   "summary": "",
+   "source": "엠투데이",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14a0hiSUlRU2xmUUt5bTdrY1hCNXQtY3FsbU11NGdqZUVUV194MEdBdjR2LVY5T25WQmxhb2xhb3lRbUZKNUZTeFpaOWxjVzRlbWxsOFkyWWxCRGtwMVcwZ240TnVZXzc4cWplQlBpQQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "소액주주 보호하려다 성사된 M&A도 흔들 …의무공개매수 '확전'",
+   "summary": "",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nc2VvMDBPMTVQNkw0dDI0cHF3d3NONmRlMGFZbTY1ZThqajhXVlV1NzJWVzRoZTlXbkJwY3E0VThQMi1DTHlEaUMzRF9VbmRRc0E?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "기업은행, 7차례 무산 KDB생명 인수 검토…\"확정된 사항 없어\"",
+   "summary": "",
+   "source": "메디컬투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sLXBWREtha204NUZjTkZualRnbG1jNEk0eTNRcTc4ZnE2dVVIeEY1SkFDSFdTOWU0WmM2QW85SlBhUXBHaTFqd3I1OVM3Mm54WHlhTlNvSFUzQ3BvSkxiTktrOGNjQWdwZTAxUg?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "TPG, 공개매수로 롯데렌탈 지분 94% 확보⋯'상장폐지' 청신호",
+   "summary": "",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5SVN6VS1zT2hucUFPdEd1VFdEYnI1aDBQOTkwYnNQSVJnWHpwbGlmaUZURldSdHlVTDU0MTc1Q2FucDZDRl9CMzVobFh5d3Joa0JuLQ?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "유진 “정밀실사 후 종합적 고려”…공개매수·주주환원 가능성도 [시그널]",
+   "summary": "",
+   "source": "서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtUTdoa0VFQkRXTTV6LS1VbnQ2V2F6Rjl1LXRJSURGT2Y4c3U2QjlFX3FGVWZ4aDFHeTlxTXF4bFFJcjdmaUxLNTNYczRuTHhPWGZIYmtYdjBQczZMdGpqbTd3MlJuNnVlYWc?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[M&A 캘린더] [12월 7~11일] TPG, 롯데렌탈 공개매수 대금 결제",
+   "summary": "",
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Fc0NJT1VteEk2UC16em1iQVp1XzBGa3ZVWEJ2aUpBbkVJM0tjalA4Z2xRMUppazV5dUptd2RJN2pzTVYwRFFDU2J6czNxWjQ?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[롯데렌탈 M&A] 2조 투입한 TPG, 상장폐지까지 남은 절차는",
+   "summary": "",
+   "source": "블로터",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xRURHcDhpZmMzZlJTeFNvU1djaEFGeUpiWHowclcxbnZSSVZmYk5HdlZSLVRsVkpFdFUxRnFXb0lQcmlxQWYtek1KRkd5NVdvY0tIQ3VGbUtvcFhLQW5FbExIN1RfcmY1RkF2cdIBbEFVX3lxTE4xRURHcDhpZmMzZlJTeFNvU1djaEFGeUpiWHowclcxbnZSSVZmYk5HdlZSLVRsVkpFdFUxRnFXb0lQcmlxQWYtek1KRkd5NVdvY0tIQ3VGbUtvcFhLQW5FbExIN1RfcmY1RkF2cQ?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장대전환위, '50%+1주' 의무공개매수 제동 … 국회 입법 변수로",
+   "summary": "",
+   "source": "뉴데일리 경제",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3I4N2p3MXYwdjQ3RUhaMTBzN3VpZkdXREpLMzFRNDFKOF84Z0R5MXByQi12dGVxbW93eUZxYVlqNjNtdkRNbkQwYmRTWGl1QUdNUVJtaUlWM1ZZZzFUYWJYS2NSTDl6cG94MUxqb2ZJdjlvR3VoYjczcXJNbGNmWtIBgAFBVV95cUxNN3I4N2p3MXYwdjQ3RUhaMTBzN3VpZkdXREpLMzFRNDFKOF84Z0R5MXByQi12dGVxbW93eUZxYVlqNjNtdkRNbkQwYmRTWGl1QUdNUVJtaUlWM1ZZZzFUYWJYS2NSTDl6cG94MUxqb2ZJdjlvR3VoYjczcXJNbGNmWg?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "의무공개매수제 칼 꺼낸 자본시장대전환위…일반주주 ‘매각기회’ 도마 위로",
+   "summary": "",
+   "source": "헤럴드경제",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eDQ1SDl2M3pSY25CLTVkS0RXZ1pQUGpXMXdVbWdYR0NIYXJrTUdtWWxGVEQtUGZoX3lsRzJCcVVXRm8tcDdsU3R6Ry1NU0RWQWFCY2RR?oc=5",
+   "tags": [
+    "공개매수",
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "국민성장펀드 7조 흥행의 그늘…앵커 없는 하우스는 돈줄 말랐다",
+   "summary": "",
+   "source": "마켓인",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ScFFfY2cwU292SzdQWk9ZVHJ4b1F0NTFIc1NDUExyLXNQcHppdC1VV2tneEFzOW53UlpmNEhibzhxaTBMZVhRaHB0eHVSUEQ5cVpOS0I1YU11dC1RZUlzS1pVdW5UYld3b1EwLVc4eEE3dw?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "한투파트너스, 역대 최대 5800억 펀드 결성…AUM 6조 눈앞",
+   "summary": "",
+   "source": "뉴스톱",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uTXJtUDBqdUxHOXpsZHVOVVBHZFBHWkd0cXA0TkR5OG5vbEVzaDdWY3oxZ0tCdlJRWnl6ZEpxaHBaQk9yaWRYLTctUlV6Q2d3OG5OUWhuM201TVdSY2c?oc=5",
+   "tags": [
+    "펀드레이징"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[단독분석] 국민성장펀드 투자처 총정리, AI 8조·블라인드펀드 7조",
+   "summary": "",
+   "source": "한국데이터경제신문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JTUZHSWFmeE9jVnNpVXRHeW1adFVPTkNTZ184bTNrSXVKN1BpamlSeTVfYi1EUTVJOEZUOGZPdTZHbzdwSS1PcjY3bzlsVml1bExObE9UTDRfMlRSZVc3MVJlWmJ1aXVkQWowQmI2WGvSAXRBVV95cUxNVlBNQ3NoTkJjYVZGUTNWZi1BSUZNMGh4d1NrNFBrQ28wNkp3akdEVGd6LWFQdGpWcW9hTm5wTVFDSXFuWkJjVXo1d2dNNEFXaEFzdUJzTm5PbVhpRHZpSlhCOVNtNFVmN2lGa3JCeENKVDZPcg?oc=5",
+   "tags": [
+    "펀드레이징"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "'생산적 금융' 제재 부담 덜어준다...벤처융자·정책펀드 면책",
+   "summary": "",
+   "source": "비즈워치",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGYURYZTQzN3hlM0FOWFFoZXk3SzBGb3M2aURRUnVSSHplRUtrRm9vUG9hVUZITlI4OHlCeUFjbEdrLUIzS09ncDA0eUJhczdYdEFxV0kwN0hmTkwyNVU0Z2pza3J4ZTlyNFE?oc=5",
+   "tags": [
+    "규제·리스크"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "F&F, 세계 3대 골프 브랜드 '테일러메이드' 인수할까",
+   "summary": "",
+   "source": "중기이코노미",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52YkFpNm9xODNHaWhXT3ZDczlESnk2ZUlYVV9DU2tVQU5NOW9IOWlZa0JYNU1rOXljX1h0Zzc3NVRFODZEX3p6UDExSFpEZ19Cend4dlhjYjREM0Q1SUNzZWdGOGZXYmJSU2c?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "포스코그룹, ‘잭니클라우스GC’ 매각 최종 무산…가격·거래 조건 이견",
+   "summary": "",
+   "source": "메디컬투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94Yjl6TlRtQTJld1Y0bDNtM3huNV9rQWp2U1pFdUllSjlDaGF2Z2RzSGpHUk9tbW55OEtKVWJsRk11Q1Z6QlhBcXRJV0FnZjhTOGRHQ0l3dFUzcDBuR05MMkkzTzZiMzd1Slc2eg?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "포스코, 잭니클라우스GC 매각 불발...희망가 4000억 못 미쳐",
+   "summary": "",
+   "source": "영남경제",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fLUtKODdndVFHSFByc3hTR1VtaEx6VnhsWWVydlVTekx5bVEtNnFBc2VEX1dGN3RLaVY0YURmODRmQUJ1REJ3d2JuaG1TVkJNUDNfTTZiMjFDaV9KY2FvTnNkSnhnX28?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "EQT CEO, 허가제 개혁 계기 파이프라인 증설 검토…레인지 인수로 LNG 물량 연 200만 톤 추가 가능",
+   "summary": "",
+   "source": "데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1bWF5SXZYdGJSUHVnOVBmVWZjVWt4bl9OY3lOZ042d3A2R2FjaFVzZkZJZl9GRUFydE1JRk9hVmhYSGh3c21JYTdaOVd1Z25ZbTFvNWVXdmYyTWdSdUNQdG5mdHN0WXFnWGt1MXczNlFZOWM?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "EQT"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장대전환위 “다올증권 지분 거래, 일반주주 이익 보호못해”",
+   "summary": "",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcUJrbm5QT1Jhek4wTkFEYmNqb0JpaWhHMFZQQjkzSm5jazEtRkxnYUtoR01sRzFCVFpMUjVOS0RGYmp2V2tTV1RGbmQyVGQyX2c?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "자본시장대전환위 \"유진투자증권의 다올투자증권 인수, 일반주주 이익 침해 우려\"",
+   "summary": "",
+   "source": "소비자가 만드는 신문",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BUUhaaldsc3RpbFJ4OTA3czdvSXRjMS1WNEZQNDdBMDVqZ1d6cFVOREFTQzhjdVk5MUVXN3FyYlhUd0JleXpGUmoyWnRXT0VtaW9BSHJMcUYwdkRXRGhMZFJFV2dqU09NU2s2bDVPMGxTS28?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "“모범사례 더존비즈온·롯데렌탈”…100% 의무공개매수 확대 가나",
+   "summary": "",
+   "source": "헤럴드경제",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16T3hVS1MzN3h3Mkx3Z1Byb2dieUNHbVUtejhkZl9fVmd5YUV4WHJkYzlzMkJNTi1JdDJKWE1oeHNqenA0bGNKMDY0ajlfSU9jSmpSQlN3?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "[부동산 먼데이 시그널] 한남3구역 착공·서울 청약은 소형에...광화문 오피스 1조원대 매각",
+   "summary": "",
+   "source": "월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53cDJCMHhfY2xTR0U0ZDZzeGRqSnI5ZDQ5LUEzU2pfOVJrTUVqM1h2REtqUGJ1QTk4ZDB1aGVZb19zN3RPSUJndUVTaUQyNFVzdnR6WnpaRjJDQ2lkN2ZJb29OVl9rdWRkdlE?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "칼라일 인수 8개월, KFC코리아 출점 공식 깨고 '밸류업' 속도전",
+   "summary": "",
+   "source": "뉴스웨이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oRjVsX2tDNkJzbU5FX2cyc3ZjSUNzWHpkN0l3NU9pODZDcTdrb1M1dGZrQlNVTndENFNJS0lmTjV1SGEwODhSVkVZQ2xjSU05MEZPektLZ1RsRXBPMWVyTjNWOEx1TjJscUE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "칼라일"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "소식통에 따르면 칼라일이 투자한 아벤록이 캐나다의 아티스 익스플로레이션(Artis Exploration)을 인수할 예정이라고 한다",
+   "summary": "",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0VHFSV2xnX1RQcGxPZmUxVDVwZ0g1YlJ2S3BtZ01wbThFVExrU0JQNk00OUl3QnJWSEJVYlRQNlBES1l5ekx0cE1JdzdqQnlwTkxXNWZPUWdqSFFNODAzV2lpTG8yOWFsdFRSTmhuVVlzR0drNDlZ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "칼라일"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "title": "롯데 재무구조 개선 2년…롯데렌탈 매각·대산공장 통합 성과",
+   "summary": "",
+   "source": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JdUFqcHBHNUpQaGxHOHFJZ2NNdm81eGxHR2p1VjE2NG1OTUhsNXVLajgweUV3X3Nfb2xTaXd2WkJob0g5U3lERS1EZF9GV25IQXRtUnkxVkJQX1FVV1h5aUVUekpiMjA?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
    "auto": true
   },
   {
@@ -228,6 +1085,18 @@
    "summary": "",
    "source": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmeE5QOUVQY0xLTGQycjM2SzBQMmdCeEZxdEFxdHhJcXlJWmVvZE12NkFaSlBDdmtSUEgybUk0a29wNzczX2psV3oxTnozRl9lZHNIb3RrQk5uMlF4?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
+   "title": "[단독] 포스코그룹, 잭니클라우스GC 매각 무산",
+   "summary": "",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vWklMc0FLWjBPOWFtX1prTEozZGtLdS1iaUt0S05fcFBzd1p6LW1HcEwxLURoQ28tZUlQYzdKcXJfWFhhaE1FU2dmdEloZlNEeEE?oc=5",
    "tags": [
     "매각"
    ],
@@ -4057,850 +4926,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xUU1yUXM4cnRUcGtMWDFrSjhkTlZDbE5RYmVIY3dpcFpsdlRiODltZ2hZRDdzUFVMVkFtdlJqU2k2N01ROFQtNjgwb1NoXzl3UnJITTlyOW1JR3FURW8wQg?oc=5",
    "tags": [
     "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "“M&A 미공개정보로 200억 챙겼다”…주가조작 합동대응단, 상장사·PEF 임원 압수수색",
-   "summary": "",
-   "source": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX1Bwa3RNMER3YTNXd2htb2NpWVJ1amdFTkY1YVE2cklUcVhHUFBBbklGVlRLWmVmNUZ2bGtrTXpyNzB5Wm4zdTBCMDE5OW9VSVE3ZXZ1SktoLTZNOWpIV1kyNnJuNFY4bDZ0cGlLNDZORjM0amxGbnhxMWtwWEpPRnRjOUFFUVpK0gGcAUFVX3lxTE9VV2ZSeDFiWm1HVnFVWXJ0bGRQMTR5UmttS2pIWTQ2TTR4SHJFRk1KWHozNDAzTmxTbDJDMFNwVFdDWnVycVBfWVZGenBJa05SZEFya2JBMTByZENKU2Jsd2FLUS0xNUFQWDdvYWNVQjJSNnhmaWt5VVpzRzU1WkVqVmZrUWJCczR5dFZVaGVCamVWNzFGZmVZS1RKbw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "아크앤파트너스, 해외 LP 유치 추진…2호 펀드 5000억 원 목표",
-   "summary": "",
-   "source": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYlQwTFNKY2ZaRHV2aGx4UFZBZ2pLalpQcElHOFdIdndsMmFFcTZidVJ0SHp1UEZxeHRuaVVpdjFIUnU2RnF4ZnZ6eUdxSGYzOTYtekw4YnZYb3RIMnI3bHBDN3hoS2Q1NnBDOHJBaThkaGU0cG5NTk9ZZzgwYU5wa0tDYmFpQzF3dWZkNTA1UXZkSjBGUHV0bjQ2SXJOQ09y0gGgAUFVX3lxTFBiVDBMU0pjZlpEdXZobHhQVkFnaktqWlBwSUc4V0h2d2wyYUVxNmJ1UnRIenVQRnF4dG5pVWl2MUhSdTZGcXhmdnp5R3FIZjM5Ni16TDhidlhvdEgycjdscEM3eGhLZDU2cEM4ckFpOGRoZTRwbk1OT1lnODBhTnBrS0NiYWlDMXd1ZmQ1MDVRdmRKMEZQdXRuNDZJck5DT3I?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "코스닥 상장사·PEF 임원 결탁…단일 M&A 정보로 200억대 ‘꿀꺽’",
-   "summary": "",
-   "source": "대한경제",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2Q3E4a25NVF9VLTZXbUVXSFlHWFREUW5uNDFKSFAwVGpFTlJ3RWZXNFAwTXQzTWUyMkRHR3BRWnFrVUhnMjZnVnBrdnJEQ2dUV1RBSUotbVozQmUwXzV1R0Nlem1VYVlxRTYwS0NzaURlRUU?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "상장사·사모펀드 '정보카르텔'…200억대 부당이득 혐의 포착",
-   "summary": "",
-   "source": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1WF92bTIxNnBLa1FrOXhKRFl1dXV0c0JRX0VEMFI0MHRfdmNpZWlfZmRCd3lvclFSUHgwVldMd3hhMmVtOXVrRTREUWlJdGNhZWhEUFBxaWlyRVk4?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "상장사·사모펀드 운용사 임원, 미공개 M&A정보 악용",
-   "summary": "",
-   "source": "중기이코노미",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWEExVkQ4N2lUUC13UFZrMlJLOUVQc2lZQTVoOW14UHZxa3dPOU1lWjJyaVNjSG01R3RCVG14cFpPYjBuWTJ5cFRDblZFNktLckRiQ3NJNmRDQkhLa1Z5WGZjcWZxLUpBNXc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "\"M&A 뜬다\" 코스닥 임원이 정보 전달…11명 '200억' 꿀꺽",
-   "summary": "",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZkdqVFdoZ2ZBcXpkNXlMZGtacURha3Nva1ZJd0dLXzNzQ1pWZ2VmcFVwR2FOOXU2ZUM3S2JOS0liaE9RVDY1azBQRHo3T1JJVERVcEF6bk9ONjFkQkRHNmtraTItRXBiVVE2VzJ30gFuQVVfeXFMT0lmR2pUV2hnZkFxemQ1eUxka1pxRGFrc29rVkl3R0tfM3NDWlZnZWZwVXBHYU45dTZlQzdLYk5LSWJoT1FUNjVrMFBEejdPUklURFVwQXpuT042MWRCREc2a2tpMi1FcGJVUTZXMnc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "미공개 M&A 정보로 200억 챙겼다⋯상장사·사모펀드 임원 등 11명 적발",
-   "summary": "",
-   "source": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tVTNRcHNTMUUwOWRVeGhxaFB0S05JVktHVnRoT2lXMXVXbGduSHEwMHlsTHhhYy1qYVUwaEUtNmFLbWxjTHEzaHlZZVZDXzBscFVQNQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "미공개 M&A 정보로 200억원대 부당이득 혐의…상장사 임원 등 11명 적발",
-   "summary": "",
-   "source": "뉴스저널리즘",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4NUlUQjF0UzRJb2ZneVZBU3ZMVEJmNHFqVUNnZ3FSMEVNVUxGaWg5TVVnZ2xfYk1JM3NxZVdUd0h4UzFzRkVvN3VEVzVSUWQ0M19LaE5zUy1rblpDbmw3dUh0b20tR3R6RlJR?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "또 터진 '정보카르텔'…M&A 미공개 정보로 200억 쓱",
-   "summary": "",
-   "source": "머니S",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YM2lMYXI1MjZESU40Z1ZCN3lBYUhISVFlcWlnTF9rSlZHTld4SXh5eXRfWnNndmZ6YU1idjFyOVpjYU9UMThsejlHZWo0cl96eUhfYl93WUxtOVdvSXc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드, 7.2조 조기 결성...당초 조성 목표 3.8조원 크게 웃돌아",
-   "summary": "",
-   "source": "증권일보",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94U0pPVkNTbExDTE1LbVpaUFZjT2NVSWo5NEZ0RTdJUmxBTkVYdVFVYTd3VWEydnVUdnN1VGZCX05TczEyTWNsc1Q0VkVVUk13T1JJNzVEbk9IZTV2SVhGaQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "아크앤파트너스, 글로벌 펀드레이징 본격 돌입...글로벌 LP들에게 선택받는 3가지 이유",
-   "summary": "",
-   "source": "전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZUQ3bDVMcVNsMUtVcXZSaXhSWmJHdFI2LTlXX05zbDNLMl9udEI0dUVWR3IzMHRyNVRqekk3RnBaZE0yemo0Qm5xWWdlUQ?oc=5",
-   "tags": [
-    "펀드레이징"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 7조2000억 조기 결성…이달부터 투자 본격화",
-   "summary": "",
-   "source": "더나은미래",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTSG1MZEdueGJNWVhRdDB4UXhQSUpYUUMzSWxBM05QMUwtSjJsaEctU2RVWW1yQVFEMHZMYUt2eU1yblZGRFZ2UzYxUlJTQ0ZLMHc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 승인 32조…정책성 펀드 7.2조 조기 결성",
-   "summary": "",
-   "source": "자본시장뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBERno2Z05zeVFqVTlJc01ldTlhdUtqZ3laNVdrazNJai1sWEpYNHN0ZE9xZkx0eFNOMWY4azlEN09LMngzdWw4X2Vnb0RETzVQXzMyWlBvN21SN1ZJd2tpWnFHdTNYUkU?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 7.2조 이달부터 투자 개시…중소·중견기업 지원 확대",
-   "summary": "",
-   "source": "한국일보",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlaGJ1WmEtVEZXcWpWc2Z0SUlYbks5WHdNWEYxR05NekhvdEZ1X0otMkViVXFUMEotNkJlUGpDdWQzbG5yYnZDNXFwWkVfeVhMRENmaGQ2VzBMNHloandWb3pBVzE2NTZwalFhcXB5MXlXX1XSAXNBVV95cUxQZWhidVphLVRGV3FqVnNmdElJWG5LOVh3TVhGMUdOTXpIb3RGdV9KLTJFYlVxVDBKLTZCZVBqQ3VkM2xucmJ2QzVxcFpFX3lYTERDZmhkNlcwTDR5aGp3Vm96QVcxNjU2cGpRYXFweTF5V19V?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 정책성펀드 투자 본격화…목표치 웃도는 7.2조 조기결성",
-   "summary": "",
-   "source": "인더뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6bXVQY0JWUXhCRmdKS0pxb0ZYUFNRRVpNMnE2SkN4SVhxaW1HZXZlMHo5dGd1dEJocmU5WjZUYTdDYXdFQTg3M0p3c0R2MEhRZTVBWmNNaUVmeGs1NUZjYnFyUlU?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 먼저 따낸 VC 때문에…한투파 내부갈등 : 네이버 블로그",
-   "summary": "",
-   "source": "Naver Blog",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXNETlM3S1g4OW5IM2w2OTJiZmsyS0oxZTMwTFR6X0hFbEN3dDQ0bmV5aFE0dGVxQ0oxODNYckFFQzNLcTFVUUJVX2FXU0tNZnZiN1FjTm1kQkRwc0gtNFJvSExody1peDJSaENhOVJWeXRHa1BoNkFGZHV4OVNmRE1lb3BYRTFQSTlwNzdSUQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 투자 본격화…보험업권 8조원 참여 주목",
-   "summary": "",
-   "source": "보험매일",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hVy1lRXVMWDFGYXl5cXpMOW96YWh5eHNrazdyb1Y3TlpZb0xMOGFwSnFEWDBJMThwQUR0WG9mbFdjbDhTYjdnZFRGeFBxTGxEYkRLYm4tMU5HalA2V0czNjNpdVlnV2Jr?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "국민성장펀드 정책성 펀드 7.2조 조기 결성···이달 투자 개시",
-   "summary": "",
-   "source": "서울파이낸스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQVU1SHVpN2dWLW1BUkJSTTU2TERpWUZybC1qbDVucUF4SW1qNGpGaTlOT0Rjbl80Ukkxc25wN0FvcjUzNGF0VEd1bEFhYmpndnJ4ZXZDYTg1YjFibW1nN1hBTXd3TkpJdFE?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "[오일 Drive]'자금 조달처'에서 '투자 격전지'로…중동에 꽂힌 글로벌 PE",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREEwNW83dm1ZTXQzbTRrTFcxRy1tNjRRRFBMS3p0ZjV0TEtOeXUwNzJfY3hVT1RJU0wtazZQY3YzQjN2WU1jVHdiRVAxeU9HSWFReEN0VTI1RUNodHNXa1FuNHBWSDhZVWpkR1JGN0Nvc2J0cll2dFA4bWpLQ2RRVA?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[쩐의흔적] 롯데관광개발은 왜 ‘공구우먼’ 인수 펀드에 400억을 넣나",
-   "summary": "",
-   "source": "더퍼블릭",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdUhVZDFYT1VmQ2EyS1JHTnBmSmtZQlJjVTYyWHc0aFF0X2lrbFJBQnpIMm9aWTVoSzFLMC00LTI1Uks2WkNOQko1SVc2VWJwN1ljY3U0SkptdkdBOTFJSnl2NWlQUmFRMmdV0gFvQVVfeXFMTzNYYURXUWRJaVVoSXo0Tm9ZM2dmU2UzSktUd1FjZHZmZ1hJaUd3cVdfYWxsc1NXZ2FnVU5KeXVUSmRUZVp4RVNHaDl5UUxlWmlXOWNkTkhsMUtIeTVSZHEyMDFRVmFHX2NoQ1haS3NZ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[VC·PE 후계 점검] 창업주 지분은 그대로, 보수는 새 법인으로…BNW식 PEF 승계",
-   "summary": "",
-   "source": "블로터",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zU0NYdFdyemdLV3B0Qk1qMDU1LXhFYmVJcUNDSUlieUFBWWxzaGtPYnFSWkY2VWg1RTNua1dCX29jX1lhOVNETERiZEVwMV9pV3dObl9ocU93MjhpVWdURXprZmhRM0lH0gFsQVVfeXFMTW1EZkZoWWpFQUgtaG9HS0lRWmxyTDQwM2R4dXNyc1hDZ1lELUpsUEl2QW5YUm8zVWJMZmUyQzRQV0pBaGNyb0U2d2c3NmZ0SWtoV2plVXBxb3hwbFVEXzdwMHdWMGFrSUg5a0Vz?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "\"돈 넘치는데 살 곳 없다\"…10조 국민성장펀드의 역설",
-   "summary": "",
-   "source": "뉴스톱",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBET3pfUE9VOFdBelFQRFZrSWtxNkhtQzNtSU1uQzQ2YUxrc2hFM3dsQ3NsMGdXa2tBbUpnV2t6MWh4TDRsSGNOQ0RzekdMWmJTZUNWMExGdnd2bkI2T2c?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "센트로이드PE, 의료기기 기업 에이엠시지에 100억원 투자",
-   "summary": "",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yOFFDaXJIODBXQ3FzM0N5SHVvRWpsbHI0cktjRC1YWmFUOG81ZS1ranNtV1M3MGlVbjJwRFJROUtuTGxMN09RS0JVMWVpYjk2ZTVXZllaTWY4LUXSAWBBVV95cUxPOXo1QmJzc0ZtbWdKbjJBZy0wRE9Bai1LLWVyOTR0Y2VfWTFOWHMyS1NxVVpoSXJpLUIxNVQ1eVdVblB2VUpXQXNVX1haN1d6bHpXZlBPbzc4SnVlRHhZQXI?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[취재수첩] 기업대출·투자 여력 줄이는 증안펀드 역설",
-   "summary": "",
-   "source": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxX0pQR1ZXdEZBZGh2Z1kzbEpTQ0w2b2J5WF9HS0hlZVREYk5QTlJZNTlqV3FxOUMxZk9tX2ZWQTVxNVdwN0daVVp2WkhsQnBQS1Mwck9LZC0wQQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진그룹, 다올투자증권 인수…금융사업 재편 속도",
-   "summary": "",
-   "source": "ER 이코노믹리뷰",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4ZUVXenhpNW5uTy0yQ2R2RUxuSy1wZ0hYVTJKbVdIaDctOTJGNEpqSzVYV2doRjl1enlhckhxaEgxdE9lT044aGx1djVod1FxZkR5NkRlZlppdWVicGNEemt0TFpLR1NTMVdUSg?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3002억원에 인수",
-   "summary": "",
-   "source": "뉴시안",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lNkxJcEY4SU1jWjNMcW81VnBwRVJqTk1hR0dlckxoa3V2YlAtYzNrcW5Xd0E1cHB3UkZ0ZDNZLVFJNFJsVmZTMHFXcWFBMjBPOE9jWTMyckNFWENhYThDcUxCd2hMWndNbTlPTQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"",
-   "summary": "",
-   "source": "인베스트조선",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZTTjh6Ri02QWtPd3gwYzhQS3ozSzZwYU4zMzhNVXdYdHRHWEVQZHRfREdFNldlSHRrM2V0UXVqUEJWb1JyRGVZVzNUUFVVeUNrN1BJVWJZQ19LSlJWYUpSb1Y2cTRhdHAxRHF1NllaNGxwa3gwWlFvaDFDZmxiOEVlVQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "돈 덜 빌리고 '곳간'부터 활용 …\"M&A 계획 없다\" 77%",
-   "summary": "",
-   "source": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15UDIybktsQ2l4Tmo5dHB3X0x3TDlic2VRaDdZVXBZX1BWak1LY1dlU3I5QkpBTFRQanNpN1lDLTJMUERYam1BLTl2MVM0TkJTQWZCOXp3?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자證, 다올투자 지분 50% 인수한다",
-   "summary": "",
-   "source": "매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mN2tmYlRPWTVXNW1QUTRmT3I4LWtKaTl3NjZYLVBCNFNoNVFYUFRlbUVHemN3dzNZZ283Yl91VVl1aGc5Z3JCWDFPVUJNUzZUWXJLUkM4V1cwV0FVcWU1Z1NzUnE?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
-   "summary": "",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZdHQxd1VZeEZKNzhfWmhiNGpUVWhPOEtKRGJOUXd1aEtqTGtENlZkQkdWaHpjdENiSGtwQlJ6eUE4TWNDdUw0Q0VKemYxem5faTRxMkpvQl9iLVHSAWBBVV95cUxQNWpWakx5eDhOemV0R1k2R1J2RHYzaGIyUVVsWktKYTlqQllCQW1fVE5yZzhZUmQtS1BCTXlwWVRiYzM2OHVudDJnZktCRGNmekNIN2tzU2RsRjh3eW9XeWw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 품는다…3000억원 규모 인수 계약 체결",
-   "summary": "",
-   "source": "전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEZFQzTTI3bi1iSnh3QVJySHlQNml3R2o4ZF9DRUtYRHM2cUNvTUtyb0pJS3Q1ZGpRMFJDRUlyY1AzZlh0NnRlLV9ueFpJQQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3000억원에 경영권 인수",
-   "summary": "",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YS3ZkRlN2TWVzendRZWpEUUhmWmt6QTYyeWQxSHJZdTMwX0FlU2J6MkhvSWYzcngyNTJzTmhUY3dZdTFQaUw3bHE4NHhnODMtY2c?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진證, 다올證 인수… 2년 내 합병도 추진",
-   "summary": "",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jVHJnQkd4X0QyMWo3LVhFckZESHc2dkFkYVl0eWVmWDlWcXgzbm1obWVMQWNONURGZUJVYTZkWE84M1JuYUZXZWpLMURMQmFaU1E?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "중상위권 노리는 유진투자증권…다올증권 지분 50% 인수",
-   "summary": "",
-   "source": "비즈워치",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuTVhQd3pTTmlMWWU2bGpidkdjSk1xSkZmdU0wMFBIMkhtTVhKYmJIZFpaSkRnbTJIMUtfTG8xYUtJNHdlSVh0LWhCTldfVEdRbEZaU0paTHZsQVF0UUljN09heUVKU19jLWc?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3천억원에 인수…2조원대 증권사 도약",
-   "summary": "",
-   "source": "1코노미뉴스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fT1pZSm9DWGJmdGVEcnNkTXJLMnJCZmxrc1dEekdlaTU1TEw1MUxueUJiU3NrWFhxZHp4N0Y5REg1a2RScFNkYlhNSmkzTHhWZzNLM3hsRTBQNjZlSnNod05xU1BvTFdTY0dOa2NSZmM?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올證 지분 50% 3002억에 인수…자기자본 2조 도약",
-   "summary": "",
-   "source": "대한경제",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xWTgySk1wUEdKNVlVZzlZblJnTFV0eWozRC03T3lfYTBENEgzUkFXR1hqUEZ1ZmhUMVcwQnJBTGo0MjRJTTJEcXEyUV9ZTnZEUTZyZEdlSGRGZmQ1SXFxT00zdVNSUHBzMkdpcjQ4SWFKc1dW?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 인수…3002억원에 지분 50% 확보",
-   "summary": "",
-   "source": "인더스트리뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2VGhhai0xZWhEVDVHV2RSQXlIdDl2YWF3Wmxrb3M5QkhwYlJnemdBd2RxaGpBanNjWlFnTlprVGFpZHRSRVUydFdDaURaVWFwMXBBUzQ5OThqMkFKMEFVaV9yc0VLZmNhQnMyQnB4YzVxdw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "더와이즈 컨소시엄, 홈플러스 인수의향서 제출...다음주 실사 예정",
-   "summary": "",
-   "source": "금융소비자뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91QVBrM29taG5fRk15WTl6dFdoclFLNjVQNWJycTN6TV9GYTMzcUNHOGNDQjZrdU5RUDlDWWVKTWxFaVpZM2Q4Tm4yNHVEYnlQQVgxZE1iQWd5bU1jS25tQ3NUTHdxdnQzM1E?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "새마을금고, 시몬느운용 인수 검토…MG캐피탈 실사 진행",
-   "summary": "",
-   "source": "마켓인",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53Vl9ManhXSFc3OW4yQmFRNTZHUnRCZ3c4Rk5ZV1I4UXdoT1A4WTdLN3hqUm9Rdkg2ZWNUZ09OT2V6U2hYYnhTT241aEZuU280dmpYQlZ1MF9lNnc2aFpISW0zUnhSQWlaRlJKRzJFaGljQQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진그룹, 다올투자증권 품에 안는다…이병철 회장 지분 인수",
-   "summary": "",
-   "source": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5Mi03aXl6T3JiYnk0MmFtWVlMYlg2NHAxSTFvR3RPMlRtLUtNOFJQUkRoMEtockFxNlBBS3BDRThBTEFIMVB3RVlUYjM0ZzI5Z19hMTBCYmVGT1Rs?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권 3천억 들여 다올투자증권 지분 50% 인수, 2년 내 합병 추진",
-   "summary": "",
-   "source": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NWjlLWmVTUmlwdmhhczFzdzZBRTQ5Q0ZBSjFfV054alJPdFh0NDRnY3hsVnJLblFiTXpVQUVUYTB5MkphU1N6d0J4ejdzbVpCVDNGbUdKTTRob0FyTEpXVGNBelNPeFV6NFdHQXdmX0Z2U28?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 3002억 원에 다올투자증권 인수… 중형사 '몸집 불리기' 가속",
-   "summary": "",
-   "source": "한국일보",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nYmFQM3Y5dVQ3YmZ0aUMxUGJnTkdaUUZBTzh2UDBKdXMtc0tMMmdCYXJZRzR6YXYzUTBHcEFmbDdvbV9JMkJPVzFMVVRVNkk2RHJHUWhtbkZFcFVHdzFXejhveXdGNG5CVndnV1Fn0gFzQVVfeXFMTnFCWk1CemVjMkprTGtlYkpZWF9nendBc2hpOE9HUmdRTTItTTRBVlBrTXZGeTBmQ2RwWHRMeXRYeU5CbG5VaVBOSUNYdHAxM0RsaktOR3VXOTU4ZHltSDNodEI4ZXUtdlpTcWdBeTZ2Q191OA?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 3002억 원에 다올투자증권 인수…2년 내 합병 추진",
-   "summary": "",
-   "source": "한국금융신문",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zRHVMaHlyVzBLVTBELXU0WnpESFFLSEkwMW1YYkRWNFZVaHQ3eG1iaWswNkhUcUVERkJGM285RVcwTXhGYk1USmxKb214TlVkR1htRlh6ajZSc241MG5WRERLUlpvUE1JOXY2NjZicjFJNFcyTU1mdXlFckM?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자證, 다올투자 3천억에 인수 … \"2년 내 합병\" (종합)",
-   "summary": "",
-   "source": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQY0pxZlBuQy15NG1uN1JlbDlFNHFQamxXNkF6WHlTOWVjTGhJdFU0NHM3SVNQOTc2WFFfcE5uMmY4MVNlNGJpbUpqcjVzazFFUDNKaV9OcDJiSVpTNmZPbTYyRTRsWnpBR2lvWWhyTUjSAXRBVV95cUxOT1VvQVEwZVNvcU5sS1pfS01PTnk2MzBIdVI1YnYwYlRGOWMxWEV4YVNLSE1qYmtiQTRrWUlfNlNVMGdmU1BaWk9KVkhlOE5oa0x5Ul9PRGZZM2lZTHVUNnRYNFJseGxHc2FuZ1JJWTBySzhaeA?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올證 3000억원에 인수한다",
-   "summary": "",
-   "source": "에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSElnNW1iMUxTVFJQaXVOM09kdWt5WTRzeFNSeWNlWVRmdHJidk1qU1NRNjhvUmNnTjh0bFVhbXZzY2c5UlhWeE5XUDdNazhFZXVqQ0s2ZUhQRXROb0t5RDlDbw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 인수한다",
-   "summary": "",
-   "source": "스마트투데이",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOU3ZYTS1DTW9iNDVYa05lUkZQYjZPRTFjRkllNGdLTUk5Mjc5ZWc5eUxXWjY4ZVdSVUNvUm1CS3RCendRcXp5c2JvNnBsMkxzbXVXSzJvSUhNR1B1Q3ln?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올증권 지분 50% 인수…2년 내 합병 추진",
-   "summary": "",
-   "source": "뉴스웍스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1a3dnR2RScEtyTF8xRk5mdGJGMTdITjZ5dzlxZ05yV20tYXhVa1ozRFNwMHdyVjgxeEtTYlNmVmF0d3FYdEZFU0lVN3FDdEt4WVMzREU2YWx1dzk3d0xhUDE2U2M3WjhKcGtLdTRpQdIBc0FVX3lxTFBRSXdkNTlocUJ2SDNOSW42Q3J3VVZLMGxnbW5NWVRvQzJUX2hnNG0zdHcyYk9pc3hrOTZ6SklGbUNWMUNaZWZlVG1LSmxPT0NzdVZfS0E2dnkxYnhibHdDUkxWMEhjRURXbW5uSU0xUjhPcW8?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 경영권 3000억원에 인수",
-   "summary": "",
-   "source": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXdUJHVzV3dzJ4QldNNUdoX3VHdVktTkhURGZMYktUdVZuMVZVMmxQMkdfUUM5NGFoVmlXLTgwZmhHSGZzTmRxZlBRRzRZRTJiQ2lsamgyanFoUQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 지분 50% 인수 계약···2년 내 합병 추진",
-   "summary": "",
-   "source": "서울파이낸스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JQk9GRUF2YUk5aUdYM00zUXVnenYwR0ZyRVkySUtrVXpxczFjZU9EQ2F0WGwtdXM4Z1AtVFBxcDhYRTBPeVd1VHliU0U5UmRUaExUdDRnbUdsR3VubzdlektfdmJHcnFCWGc?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 3002억원에 다올투자증권 인수…2년 내 합병",
-   "summary": "",
-   "source": "뉴스톱",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUUFYaTVHajhDLWpVeEJhZGtxdE9pTnptbG9sNU1hVDJDSi1rT1JESE43eXAySVNDUXFOdzg1cmR1OHZ6c3dIYXY0NVBzd3gyMmhSWGJ5dFJ4My1kUVE?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3천억에 인수…2년 내 합병 추진",
-   "summary": "",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xcmp6ZGJBeDc2ay1SZlNSYWxkaGdaUkxRSWZGeE5POVFkRmJxb1BXblgwUGNKWS1NTlFGQXFqWDZfZVp6YTJNcHBhMEd3Q21UOEFmeUd4Ylg3THpNdVpyWVRaN21SOGQwUGt0UDdB0gFuQVVfeXFMTXFyanpkYkF4NzZrLVJmU1JhbGRoZ1pSTFFJZkZ4Tk85UWRGYnFvUFduWDBQY0pZLU1OUUZBcWpYNl9lWnphMk1wcGEwR3dDbVQ4QWZ5R3hiWDdMek11WnJZVFo3bVI4ZDBQa3RQN0E?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 지분 50% 인수 계약…3002억원 규모",
-   "summary": "",
-   "source": "더밸류뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXaXVUN052cWFYTTRBeHZBamhjRGVEOGh5cTZVX21jRFkwcDk5LXFJZkZnc25lQ0UwejVOVVNnM1VfZktVcExTb2NPTnlOLWVGaVRPTQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3002억원에 인수…2년 내외 합병 추진",
-   "summary": "",
-   "source": "알파경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41RW1FNTNnaTMwa0FhM1lFTnZ0Nk9QbzBfdGVnbERyVHhHUldSZ0Z2NFkxTnhvbnotbmtUU0hzLWdTMVh6ejNURGxaTFkyMWhOVVlEQy0zSTA4REVhTDBlYUprakU2VGhRWWxjcFBR?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올 지분 50% 인수 계약…2년 내외 합병 추진",
-   "summary": "",
-   "source": "코리아리포트",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhOFh0X1BXekdNU0p2NXpYNmJqSFIyTkFSU1N3dm1Jd0NiTElmUk1fSU9wcHBtSWhYZFBsRHd5MWRwSElBWkxScWtBODR2akx4YlFxSVR4SW9QNWFUZDFwUVhDZjBNekVlTER2YzJsdkg?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자證, 3002억 원에 다올투자증권 인수 계약…2년 내외 합병 추진",
-   "summary": "",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZcTAyZzBvWk5HMW4ybUNhd3dWLUdJNFdrVXk0VWZjYS1BTWdMdTdRd2FsQktFSWdJVFpSM2VudGUxQWk3VFFWMlZqYXBsdkNYdlNuemtNQWM1LS1kbXk0?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진그룹, 다올투자증권 인수 추진… 증권업 몸집 키운다",
-   "summary": "",
-   "source": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wMmpJdjZ1amRoZE96TVY4SHRabkNlTUgtVjFPY1ZGSTNOYnVwM2VOV2Q2NkQ4SVZfNGxSWTktbGJQWW1FNzFldHpITFFqX3NYVXpaTHNvZjViQWxER0JodGpSTDVyV25aa0VONkRPcE_SAXRBVV95cUxNVzU4eThOYTZzemVFREpXRVRHOUdmb09xckVQOXdBeUFkanFjNnl5UzhkTW96dEVXT2RKTGNRN2cxWUk1QktxOHVGRjdhLVFZZE9IZFA0MURCUDJSQVlVRzl0NGhZTlItSUVCWjhvTFVGaUh6RA?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "\"자본 확충·사업 시너지 가속\"...유진투자증권, 다올證 지분 50% 3002억에 인수",
-   "summary": "",
-   "source": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oMUcxSUhTSzkwWVdNYzJnd1dGaXR1VzJRTC14UUpWV0VjblEzbTlKanFCTHNYb0Y0NXNMeExWQm4yNjVqMlBpc29oVmc5RGFOMkVZeQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 지분 50% 인수…\"양사 합병 추진\"",
-   "summary": "",
-   "source": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5d1VnT0k3ek5JeXVSNzVvSGFtektDX2FEajhRd25UY05iQkxtWkhNMmY3SGstd0xhckpEN2V5Ujlnd1ZmWElhdHFGa1VjRGdWOWZyNDZ5cDNRQQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "신한금융, 내년 최초 '6조 클럽' 관측…롯데손보 인수 효과 '낙관'",
-   "summary": "",
-   "source": "블로터",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wN3dWZ1lTUHBidTMyMWtUVjZES3dTRERWN0lIWkp0dnBVd2c3TDBBd2FGQUZkcURMby15WHktaFFRcHVBTnl0d214ekpnMHFxWVA3azNZM1dQQnhndHFuSWZVb2tUUE5j0gFsQVVfeXFMT2ZYd3dsZ3RpYzlsUkFyN09PZU1zOFgtNDF0MGFLVXVuQTVfaVVVRWlsMU0zUmJGQnJhUktjZFliWXoyUnBxcjNvN3N5WHVMTVZLaDNiZXpzeVVNRWVCeG5iMjY1azBGQW9oS1pz?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 3002억에 인수…2년 내외 합병 추진",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaVNfSzc4aFJKeEttWk1tbXpraEp5QXFuUmdQYnRCQkZwNHlRZVltRFRaTkZDSlJZNTBmX0xxcXA2d3VDNkpDbDExVDhrZ2Qtem9ZbV9COEtod1lTS0Qtel9DM0t3R2VBbFZ1R1MxQUxVS192MGZ2OERWaWNGZFRZeA?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진투자증권, 다올투자증권 지분 50% 인수 계약 체결",
-   "summary": "",
-   "source": "MTN 머니투데이방송",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OQkhYSnpSQ1FneV9zS0NrZkctZE5GYXFGemJrVEM3ZUM0aEVOVllVcHZOZV9xWGpNbDZSZVRub0FrOVB2d2MxaENFNkhCMGY2R2N1cUx0anZ5YmNiSU5N?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[마켓인]유진투자증권, 다올투자증권 인수 추진",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzBld3dud2tiNVNqYWhDYWJGaU01dWpsYkJRWHF1TGJBcTFrUGp1X2xYN29qYjBzbjBSNmRNbElrMTVpcDJ6T1RjUmxDSmxLY282cnhySi1yY0JuQlN6SzhUaU9aWTFjM3FIOWhjTUFLT2ozQTJ1NE5yemZ2VVVkMQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "나우IB캐피탈, 빙과 제조사 어니스트에프앤티 경영권 인수",
-   "summary": "",
-   "source": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRm9MLUZTWWZkUFB0WG5yaWxuZXVlR0hDUmh6SGdwdFUtT2I2bHdVaFBTRVJLQkQ2WDNBNzB0N0xwaWZIbjJzTjJwSi1XQ3JWNWxNczJPdUFjaFJGbk5HUzhGdGNhNS1haU1NSUU3Ny1mNjNwQkUxUkJ2eVd3LXZGOWNkelpLNkXSAZsBQVVfeXFMT2ktRkZqUEVXN0pYMnlIS2JCaTJaN3c1dHVuQkxORHF1WURlRGRpY3VnUVY0MG45dmhZV3JReWUtWGJGalJoT0J3em1Dd1J3ekFhS1QyVkJxSkJrZTdxVjZuZnZTZnJha3h5YnNkOS1qbEE2VG9WUnp3VVRUVzJZOXoyTkdXTHBtRUdmNGFMYzdhODJPc0ZLYlZYdVU?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "롯데관광개발 흑자 내는데 왜 외부 투자 유치하나, 오너2세 김한준 지배하는 펀드여서 더 주목",
-   "summary": "",
-   "source": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLa2czNlhSYTlaSTdSYVE0VTc4ZldkbklGUjlsWWFBQk9sUXkwcWgwREtLdU9xOUIyMjRqaXN2V3g4NEE5X2plNTcwS2lOTXR1VFo5cFo1SVEyZjA1eWZNR2dNd1ZfMGJBWmpPMThUUW1qUDQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "‘KFC 투자 신화’ 오케스트라PE, 日 매출 1조 제조기업 품는다",
-   "summary": "",
-   "source": "비즈체크",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ReEpJTW1BVUotNldkellZRkhkMnViNUItc3hSQ3F6QnZOR1FSSHFvM01FVzRjTU9iN3JRNDAwSmZMM1kwcXFMb3VudHdvamp5R0J3cllodnhfRnBGanNzOS1YRmVZZHh3SnNjNlNiNA?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "'매머드커피' 오케스트라PE, 일본 동관 제조업체 KMCT 인수",
-   "summary": "",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91eWxUcGVnU3VpSy1kWlUwSTJKcEdOOGZjZW5oUzJ3OVU3V2VqMzc0dkhWUGNsbTk5VVQ2ZThfNTlIUlF5cDc1MWpRdkdDZ1pjNnc?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[마켓인]자금 조달 난항에…VIG 유영산업 매각 무산되나",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkdBV2RxSFFXSko1YWk4VFZfV0FDVzNGdWF1S2VISlBhUDE4cVFiUm80WFo1ZjZVWmVmY3pETGQ5M05oMF9fWjNTMUtPSk8tMEtkZmxKQ0tkOS1wNjhxR1prWmdSVE9QT3lhOWhUd1RhelRUVW9lekYwdDVGamVZcQ?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "VIG파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "“유진그룹, 다올투자증권 인수 우선협상자 선정”…증권업 몸집 키운다",
-   "summary": "",
-   "source": "디지털데일리",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtY19Wc1lZQm44eWJDdEw5OWFkd0FHZEdybmxZdy1kcFJBZTg5RlBmQXRxNnVWNFBvNkZRSVpzTlpiY3ZMaVM0TDUtdEtWY1pMWDdhT3loTkhSNnJrY19MOEdDeE0?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[MD 포커스] ‘한화 3남’ 김동선의 갤러리아 재편…복잡해진 매각 셈법, 커지는 재무 부담",
-   "summary": "",
-   "source": "마이데일리",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQWdLQk9fZjI5N3ZteU84cmItOWtLWVdCQS1OY1NDRFQwU1dDLVJqNGtoemt0cGkyVUt1ZUxkWm1zcGRfQ0dWZWNrWjFLS3NfYndDU1l2X3VySXh0S3NJYw?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "title": "유진그룹, 다올투자증권 품는다…이병철 지분 29% 인수 우협 선정",
-   "summary": "",
-   "source": "뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LS0NKd05idVF6S1FYakZqUnA2ejYzb1pFdnkxZ3RfNHNkdlpXeHJDUWRhWXAyQWMyUUVoWVBBblJEemN4aVJ1T3VDVmpLVHlMajNpdEVVN1dIYVJBOGc4MlJyaWNGbFVQcmIyTWtvaw?oc=5",
-   "tags": [
-    "신규 인수"
    ],
    "pe": [],
    "auto": true
