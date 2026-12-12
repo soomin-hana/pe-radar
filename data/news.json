@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-12T08:06+09:00",
+ "updated_at": "2026-12-13T08:01+09:00",
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "한국투자증권 PE담당 신설…방한철 본부장 영전 : 네이버 블로그",
+   "summary": "",
+   "source": "Naver Blog",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFUwdEFaMDF1RzVJQUdoUlBtaVp2QXBmRk9RYUpjcjZBWDBWeVVJazlndkNqMFFEUDgtR1hXWWZKdWVNNUl3QXF4eU10MkpqTTZFNVBxYWQxNWlGNUNIMm5FUnZFRVN3MUxuQ1FmaEc4VGc5ZmpFSVpnMUJYN2xYUjdYdWU0dHp0UUszUUFaSQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
   {
    "date": "2026-12-12",
    "title": "사모펀드 인수기업 늘자… 신평사, 대기업 집단처럼 ‘PE별 평가’ 고민",
@@ -24,6 +36,56 @@
    ],
    "pe": [
     "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "카디프 품는 한투, 갈림길 선 KDB생명…생보사 M&A 새 국면",
+   "summary": "",
+   "source": "투데이신문",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53NVRJaHBkb0xRWjdZbWtZVktZZU5wYVRDVTZHZzR4cnlOaHFmazNGWmJPamFNN0FrX2c1ZXJ4c3dBTFM0VDh6OHgxMXVMNG8wQkNHRXR1YVN5eFVQZWpLTVg2a1ktZDJvT3JHWi1Ca9IBb0FVX3lxTE53NVRJaHBkb0xRWjdZbWtZVktZZU5wYVRDVTZHZzR4cnlOaHFmazNGWmJPamFNN0FrX2c1ZXJ4c3dBTFM0VDh6OHgxMXVMNG8wQkNHRXR1YVN5eFVQZWpLTVg2a1ktZDJvT3JHWi1Caw?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "[돋보기] 유진그룹 M&A 이력…다올투자증권 인수 논란",
+   "summary": "",
+   "source": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZGYybDB3QVltT2h1VEhFeV9pREdOOVRrUi1FSmIxMms2eGpUWUp0WndaWEdydmNlSmx5b0xjOHhJY1h0YVBUUDRUZEktdGNOYnZNdG5VejlFUWZ6RHdYM2tjUnZXU1U?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "안보심의 넘고 소수주주 보호까지…더존비즈온 인수 이끈 김앤장",
+   "summary": "",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QMmlZYi0zeXpqejNnVU5iQndiN0FzVmJiMk1oUlhCYW5hbEozQlpPWWZhLUhQcE1Pd0V5LXZyWTc4X1ZDQ3AxemwxVlVQSEhkb2dKWEhrM1hCVnJlRVNPUFl4THlJRGk0ZUNr0gFwQVVfeXFMTkkybWRzZmJiR1QxWi1ZX3ZxRmR3Z1paazlHbjUxNUFhZ0pZckFpOXFnRGdMeDlzMVIzZ1VvS1RocVhPVWJGUjNmbU5jdlV1VTlFQ0JpQ0pKRm8xUTRvcnlQY2ZpWmpoM1UwTHl3UXBubQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "title": "KKR 계열사, BrightView 주식 1억 9,440만 달러어치 매각",
+   "summary": "",
+   "source": "Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhbUZmMk9hUHZXM25fTUduaGdZc3d2MDNuNzVHOTdrZk9WZHIwNmV0bUpWT2pidldjd0V0ckJqbEQ3VzFNVzQxSHMzN0VTSzAxV1F2bmVqR0hOenMyMUw0dlMyQ1RMVjJyYmVNR0JfYnNUaURxaU9WbDdKWQ?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [
+    "KKR"
    ],
    "auto": true
   },
@@ -740,6 +802,624 @@
     "매각"
    ],
    "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융지주, 카디프생명 인수…종합금융그룹 도약 나선다",
+   "summary": "",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SRng5WEM2MkRzUnBudVA2OExnaDdHbTFCNjYxNms2NndCdmZHMTM1YXA1bldIRDBLM2VGUUI3bmVMNGZTR2QxbE9mem1oYlRHRXZ5dk1HVENnekRDbWNLTjd0aEpwdEMw0gFuQVVfeXFMTjFJX3BqVGpNTGxSejZMdmRWVHpSTkYzNEh2QkhXblJ6aGh0Mjl0cXpUMEJGLUNmdnAwVjRzYkFlX05tQ2VURFhHQUs5UnQ3OEUyQW5sRkYzekowVTF0MmU4QnN3b2Z4WENyVWxoV3c?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수...생명보험업 진출 본격화",
+   "summary": "",
+   "source": "금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YjR2Y0xubXFxZXBySHYzZFNnWDg1Ml84aDZGb1NYSzduaWg3a2V1X1RTZkgyaEV2WGdsRVRxdmlub0tMVWlGNk1yRzNXOUdvdHNhZFgzMzNLNm51bkE3NWJzb0dPaUwtLVE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수…보험업 진출 본격화",
+   "summary": "",
+   "source": "대한데일리",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11bHpxM2hNbFhDNHRQMTM2cTQ5bm5BelV6TlBiaXQ1QzJHZVBVZ1dpM1IyakxfRE9ubnVSSzhSZlczNTgtTFBWWGtCWUxPbkRIY2tHcHJZZmFVVkVQYTk3LVBOellER1cxclJn?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합)",
+   "summary": "",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Y3JSYW5nUFFtNmhWd2tDaldGeXRQbGhUTWM1QzZRYTczaEpGVUpEMGNYRnk2QXF5SkRzbWc2UFVhbW5wVmhYSUtucXVYOTRhaDM5YmY4VGRvYnPSAWBBVV95cUxOR1JHZXB4Z2k2SzZFTzByZ0NwNGRjNlBLOWx4UW56cEFtcC1FSXk5ZnhfZm5HWXR0OTYtdEswcXhhZGktUUFhb3FNeUJDVC01Xy05SktacTdxVmR6MU5heXE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "KDB 접은 김남구의 계산…적자 카디프생명 면허값 인수",
+   "summary": "",
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtLVV4Z2RRU01sNUV3TkROMHdlZGlIQkVDcGxjSkF3dXI3MGpDZ0w1QjcybC1rU0JaX1R3blBaVWdId3RtdjYxdlZsY1dmUHc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투금융, 카디프생명 지분 100% 인수…보험업 진출 첫발",
+   "summary": "",
+   "source": "뉴스톱",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83U2tFNnZjR3FaNjM1TmZvWXpRMDYwNE9oVDdpTHIyUm5SbmVTMHpuMVMtTEJySFFBNG1iMkhGSFdLNzZDdWw5am5yNFBfc2xpQnNSWUNmWnZoVFljRnc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "더블유게임즈, 더블다운 공개매수 연장…완전자회사화 막판 승부",
+   "summary": "",
+   "source": "뉴스포스트",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhOHd2S21HZk0yOTVWQXRla0VScEJlbTNoSGxfOHk0SGdGOVZJVXIyTkdBc25ZTFZJWE02bzFIa0hzYW1zV3QzeC1rVGp2YnZvUHRVc09SV05MZl95SnFqc0JkcUpvamJrclE?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수 계약 체결…보험업 본격 진출",
+   "summary": "",
+   "source": "메디컬투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTNWV0LXl6bi0xc2R4UkNucU5DVHd2ODJRLWZLTzluMUtSZW9URDRkNHJGQ1huQV9IdjRXa0d0dkxIeHMwaExvVExLZkFaUDVxLXVPNW9Pem1nNVFndGs2Z21FTUZ5d0Y4cjRvRg?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융지주, 보험업 진출…BNP파리바카디프생명 인수",
+   "summary": "",
+   "source": "포인트데일리",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZ0lDSW8yZkdBM0ZlVzJBLXV0N09mMXlUdk1FdEhEbFJHQTcxTTUxRnIzbk5OeWo1RjN6RjRFNmZXUTNtNmVicmEyc0UtTDV1Rmp4SWxvVFpsa0RXRFBHdy1yR3J4WGZtWkdfOGsydWLSAXRBVV95cUxOOHRMUGUzZ3BHYnByQnduSk1RdHJMdml1Mk9TdGV6T1FzdFVkQlZoSkhUQmRCMFpLTnBaSW1COXV3UFB2SGVBUWZkUXBOZ3VCZHV0UnRLalFhSDhFNHJtdG55cUxtMklvSkFraUk3c2h6aGcxZw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "더블유게임즈, 자회사 지분 94% 확보 눈앞…연 400억 순이익 개선 기대",
+   "summary": "",
+   "source": "리드경제",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5WTgybnFKZ2JEa0x0clh3Si1YSHV5X04wNlhENm4waW9Xdk51QVBKYXJmSmZNazRqQ0ozbFQ2b2RrSWdGbkZFQTRmdkd6bWJIUnE3SEt5Z2dyd1hqMFJGSENoeWNRWVBMZHgyZE1BOVk?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융, 카디프생명 지분 100% 인수...보험 포트폴리오 추가해 종합금융그룹 도약",
+   "summary": "",
+   "source": "생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UU9fQjdVQnlsWEk3N0tqOEVoVUgwNzM4dkszSFVCN2R2Mk5XeXB1YXF6SWE2N1lFUHNYRldoN0lXWUJuZVlTZVlpRU9RVlhFLW1LWm1wZ2FzVTZzSGlIa3lOVFBOT2tEbEJuSg?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투금융, 카디프생명 인수 계약 체결···보험업 본격 진출",
+   "summary": "",
+   "source": "스마트비즈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VSE92ZTRlMTNMUGRIWlpSWUtVdUhyeWNCclkycmZiMzVaUmhNa05GVVhuVmo5UlpSX3FrWkNVenJXMWdmb09IakpZVGhFR083Sk9jZWowY3hFdHdKWlFSNFRjZWtEeWJxZmZaSQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수...생명보험업 진출",
+   "summary": "",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wMGIxTE4tU3pjOE9QU0xLdWhrdTV0NVJwU1F5VWV5bnRlZmVPbVpaaHFHNTBKTUZfTllsbHFQTUlPSkJndWduZmFJSGo0MmNxdVY0ODM2N2h6ZUJkc2F5TWFySHpBM2ZyVUJrZUNqcGtXUE0?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 투자조건 이견\"",
+   "summary": "",
+   "source": "생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pa21JYU1yQ1RlRnRHRDBqTWxlTk5wXzBtbUN2MXo5Ri05SnVzd21YSWxhMmFocWRmSTBFNlotWlItWm1hZUFwaFNZSG9QRjl6bkFNTFlVSlpXU21LMm53VVdsazhYVEU4aFNNYQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "지분 94%서 멈춘 더블유게임즈, 95% 위해 8일 더 뛴다",
+   "summary": "",
+   "source": "디스이즈게임",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ejRScndfV09KR0hZZzNleVAxZ0lyQ0xHbDRMTkpSVjJkRGdEdXZPR2VtVTlXZzlYUmVyNlZhSXJTYnJ1bmJONTRzcXZ4ZGNzMDlRaUw5RDlqTlBJc3VfSHBEYw?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "“보험업 진출 본격화”…한국금융지주, 카디프생명 인수 계약",
+   "summary": "",
+   "source": "디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tcHhuWnZwV1VlOWRUX0dOSTZsMzY2dXdPd0JseTRJd0ctMnZXTGllNUVnd1ZGOFZVaDVCNUw1UXJacjFHbXpCcVhtQXZIN29sbi1rUGlDSU1ucUUxNDMxeW9lTGU?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 지분 100% 인수…생명보험업 진출",
+   "summary": "",
+   "source": "오피니언뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwWWpXdnc4ZGZaSkUzeThqYjFHdEpQSUIxSG1pSFBXMl9qMDVBVFM1dW9mQUUwRENUdHJPZFpOM0RMS2hrTXdpSWtNQXpPUEl3NUx4eUV6ZHZzMVpPZnJzMWluYUtVQlRTUUowUTE3UFZQUQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융, 카디프생명 지분 100% 인수…생명보험업 진출",
+   "summary": "",
+   "source": "서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkX2lvdzZpbVo5OGtwY2ZKdmNsaTBBTHpEWkRzaXE2T1lSMC1DbjdPcFpQNVFZaVJGRnI1d1V4YW9lM2w3WDBtS3lSMVJXSXRZNmJYTjZuakpQRkJyYXI3SnBDZ00?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융지주, BNP파리바카디프생명보험 지분 인수 계약 체결",
+   "summary": "",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zMVZFb015T1BNVzZRRGJudmhmZ3NfcThDczJHTHBIc19MUzM3QjhYWkxiakNCQ0R5dzY1bVczSW45Z1BpdE5yWF9Tb0xsRUk5Q3ZQaE91czlfV3p1VmZFUVppeDExY0lx0gFuQVVfeXFMT1FNS2NCMU9TRkowTjVqeTh2RF80dmlJcVdjNjlYWS1SajVTVjVLdURPTklmWmNOU1RHUmhwTTVEbWpvYm5BVkNpYk0wSDNRcDFCZlV1enpFQVg5ZVZWMlVoNFY4STVMX2w3cUJGenc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "[심층분석]한국투자금융지주, 카디프생명 100% 인수…증권 중심 사업구조에 생명보험 더해 종합금융그룹 전환 본격화",
+   "summary": "",
+   "source": "뉴스밸류",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZGFwZmZnQlh0a3NlNEtUU2dIckVUTUszeEVSYUs5V3N1VlpCTDFwYWZxSGdNMUpFV2pTamNJZ3pxVmhGNFViSkVZSzNYYm9rS1dJZXlTSzV3RzNoU2NnZzJHejFsYktWQ2c?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투금융지주, 카디프생명 인수⋯보험업 진출",
+   "summary": "",
+   "source": "아이뉴스24",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGdW13ZnpxejhneWdfdGlXS01IcFZJeEVEUmRURk81T2VMejVCeXQxWjV4c0NjS01LZl9MZGp5RExYMDBsZDNTRjlkSQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 100% 인수",
+   "summary": "",
+   "source": "FETV",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RlVGTl9uUjhmUXJITDNMMjJ5Q1BneDNWbjRFOEh6RVh5NTNBcnNLWGI5NHBCdlRNSWFRTHpFRE5pRDdRaXBrVUtmVjVIUkRINGV2UGZEWXZBUzJCRE9IY1lZZDBES1NP?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수 계약...\"보험업 진출\"",
+   "summary": "",
+   "source": "더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pWGM5ZHREaW50ZEUzd0NRMVl6VUpZZ21ZUVJKeThaMThJb1d6ZHQwVGVlSFhxUm5rWVJZc3BEbnRUclZKd0Z4Ulh5WW9DMlNfWjMwblVvSlY?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수…생보업 진출",
+   "summary": "",
+   "source": "코리아리포트",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PdnZTdnNzRUliRmNlbnJXMmxyanRFZndzN0Z0OXpDZXVzZjdidnlFTm0wUFlxdW1BcDZuSDU5LXg4dTZaOXlEWm9pLUpsdjZudkVlSFlqRGhJYVI5T3ItV3lORXMwVUZtaVZFQmh3NU8?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수…현대해상, 자동차보험 데이터 기반 상품 개발 [금융오늘]",
+   "summary": "",
+   "source": "시사오늘",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUVW5fSDAwZjhybGxLSXRDSFJMWngyRDJwallOeDl2Tlh0QmN1cnlMbHFQMzV2bUtwUEtCQ2VtMTk1T25JaDk2dGZzUmRkWFFOWXY0T3laV2xIbmk3WHpqSVZZWENNYWpFSWtN?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융지주, 생명보험업 진출…카디프생명 인수 계약 체결",
+   "summary": "",
+   "source": "www.ebn.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaWGczLS1nMFFEa29oa1pmay1pMGpzczdackc2NWNBZjJUcFVwNVZBd0pQYUdEODlrVWJmMWk2TzByZXF4TE9LcUZORzJMeGpvSHRRa0pfSTJnWS12UnpnTVMzQ3QwV2RZ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 100% 인수…생명보험업 본격 진출",
+   "summary": "",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QanBaWTRkYXQ4eEYtdGxwc2V4bnBOcE5tajg1Nk5RcGltZThOeDY1NVQ3NU9DZlNPT25ySTZpZk1VUU9IREhqTFIwblNqUk1oMHN6OA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융, BNP파리바카디프 인수···보험업 진출",
+   "summary": "",
+   "source": "서울파이낸스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzbHpPZmJrdlhVWmZkVnNuNWNTWmZaazBzaGo0UTVQMEoxS25qNkZWcExXN0lzUEd5YzhMUFgyc3BzcDUzZU5qNGNRY29hU1RweXl6REwySEdQNFE1Nm02aWxLUHY4cHU2dHc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 지분 100% 인수 계약 체결",
+   "summary": "",
+   "source": "금융경제신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeWlEcXdCelRUaEZfRDczRC1YYWZBU1ZTTkMtQUtSUFRjMXQ2RHRORlVYVzNZQVZhWUNab2hoODBmOFV4V05yWjBUS0JoUzFYTDZpWWZTNXBOVF9EelRiTkpZYmd6V0dQT2VIUtIBb0FVX3lxTE5ua0FwX1FqN05aVi1sMVc5X2dSTzJUQ3JfZ2JUd1g0WnktcWVQVlJ0X2VjcS16ZzhYU25ZeXNBSlJLcDBPNXRwTUNQUXZhd0l3Uzk3aWhrTVBXa09jOGg5N3FrU2J0RTBlN2R6NFMyUQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 보험업 진출 숙원 푼다…카디프생명 인수 계약",
+   "summary": "",
+   "source": "월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKU0RGRWYtTXFCOWwwUGFZeGgzYmx3SHJRX2l2UEpiVXBncXdELUJuMlpwMGVZVW1JaTk3N2dxVGpsOGprTThrWlo3TzczVWdFLVpVLU9zUEVCdWNEbnZvdHBKeVYyZzdxbGc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수 계약 체결…생보업 첫 진출",
+   "summary": "",
+   "source": "서울STV뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTWFFc1RydlVFNGllN0hHM1ZjNGhNaE9QZVN6REFqb09vRjU5aHFrOTJhTzRDdjBBT1dzanBDdDFtN05RckRreTl5cWFQMkp2bWZNMTNVeGtCN2xGbGpSTEZ2dGpLMEU?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국금융지주, 카디프생명 지분 100% 인수...보험업 진출 '결실'",
+   "summary": "",
+   "source": "뷰어스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LbXdGN3MwXy15djk3aE9OdXlhRDUxU0RLWGt6U2dNTW1aa1BDN3JLbUFJTldEZW1ZODdwZ2pGdmFtU2U2ODZZVHFuakdXSnNRSm0zTXRwdFE?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투금융 카디프생명 인수 계약… 그룹 첫 생보사 확보",
+   "summary": "",
+   "source": "필드뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NTM3UUdpS1RvUTJxTVBFWVJFLWcyd2ZhM3BLMHlYZjZiWGZPUTEwQnVIUDYzYjdVTnItZDVya1VHak9QNG45eWlFV25ZcnRLSEhfYzNyYThOTVZVSmwyMjE5TXJQMzlZ0gFsQVVfeXFMT3ppbEtXUVZvQks5SVFXNERmTDlXT2ZuM0lUQS16cTlPbEZJcFpRcF9kV2NrVk5nTlBqaHRSRXZOSkhiaU5CUFp6WUxmbVhYMC1CLV9YZFVaa1dQVHRZNW5oTVdWZml0V2s3SmNs?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 100% 인수…김남구 회장 숙원 보험업 진출 눈앞",
+   "summary": "",
+   "source": "비욘드포스트",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEX1ZWbXpxa1NscVVxRFV0RFN4VjEwSmc1X2ZfNS1qdVBqNG1VX2UxN3VrT0t0REM5QU8xZVNuMl82SGpkUzZaVUMyT1NUT0JMLW9kQmFxTUFrc2JpODdZMGM3VTFDNVFudUNCUzEyYnNxNF9jQU9BTGNEaGo?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 인수 계약 체결…보험업 진출",
+   "summary": "",
+   "source": "ER 이코노믹리뷰",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51YlUzOUlwRFp2ci10azJ6Q1JwRVNvcU5CVjgyMUd0V0NZUFhEU1RMVG1QTm03V2hRUlM3cXdrNWFCaHR1eUt1Szdsd3lPbnZUUExiQ2l6dkZJYXl0WXpyODFEYS02YmtHVnNRaA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투지주, 카디프생명 인수 계약 체결...금융투자 역량 보험사업 접목",
+   "summary": "",
+   "source": "소비자가 만드는 신문",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSTGxHdkUxR1ZidGREdDdITHVuSUVobFZodDdLOHdHMVpjenhTV1VESTRfVUN3WU9oczFSUW1nUGgzNmJsWlF3c0JVcDhQTXEyMGQyTWotcENOLURNLU1YTVJ2T2J2bmJ0RnptWGtPTmtoeVk?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주, 카디프생명 지분 100% 인수 계약…생명보험업 진출",
+   "summary": "",
+   "source": "한국면세뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXYzVMLThJcVpGMEgwdW5fNmFJQ3kyZDFxSm1jQ3Z6a1Z1M05GV1k0REl2NG54bnlUQ3VmOFo3QzBDMFhHdHgwRFNMV0g3YXlJTGZnazBmVll6bEJMRmU2NWJHX2pwdTAtR0E?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "\"지분 100% 인수\"…한국투자금융지주, 카디프생명 품는다",
+   "summary": "",
+   "source": "데일리안",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTVFWaFUxRGtHRy1ZVEpNX3BxWVZrT2taZGxoNzFVaUFNS1pleVh3TXBqQkJjUzBockZ5c0JLbXlhcXI1XzlUMDJCUHplQUtQc0Y3dmw1TzExOFYxTnc3bzU0dEFKU0VhUFhmNy1HZUxjeTFaQ3dnMUxwUHZpZmFFWjEzWXpmTzYtenpxWkZGaTZ5R0xNR1BCRnVMWFVkQVc0dnVBbEpEcFNDZ2xkMlhBa1BQTXZpa3pRd0VvcVZlZ3FuQzEwOHA0NnJqZlFPWWxOMUZmdnJDU2RrdWEtNF95VkVfR0tGMm5BSy1JOExGaWZQcGNMNzdiYlhqV0JETFRiSFY0QjR3OWhDT2hiYmc?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한국투자금융지주 카디프생명 지분 100% 인수 계약 : 김남구 숙원 보험업 진출 눈앞",
+   "summary": "",
+   "source": "허프포스트코리아",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01bnQ1MjN6TEFKVTRZS2dPbEJiTDZ3akdiT09EdmpFVGVibUdma25LczNwZi1fLTdwZWlZbEl3TGhpUklULTFvbTJYUDNHMGpKSlBXXzIzMA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한투금융, 카디프생명 인수 계약…종합금융그룹 도약",
+   "summary": "",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdVQtTW85eHl5Sll4X1I3ZlRldlFxbzhvZS1BcVdDeloyTWFIa0FlSlE5TkROMkxSQnJVSlAtV1I2M0JlRUllY3pKOA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "한화갤러리아, 파이브가이즈 350억에 매각",
+   "summary": "",
+   "source": "부산일보",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Vc0NSYVNqRDNOZG10cnBYUUNaTmJxa193ZWdCUkdzSXpKV3F2WWNNYlBwSzhVWVUxcmdBWkJsYXBpTklnQUFyVmxvMXJSTkFMcFc2X29SOUF3TVJwTW1RbG9xeTBISjN3VDl4cW5MMzF4WFFI?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "파이브가이즈 새 주인 맞는다...한화갤러리아, 운영사 350억원에 매각",
+   "summary": "",
+   "source": "https://www.ppss.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kUi1qMXl3NFZDTWMwc2FHUFV6LWNCRm5YN1ozc3pZSW8xdVJ4VkpZa1RkRkl6U2xLWVZxQWlDX09zNkFFblhYb3R3ekR1SlFIcDZ5aEJDM1p4S3ZuaUpEeGpGZTM?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "하나금융, 사업재편 펀드 '결실'...투자금 회수 가속화·지분법이익↑",
+   "summary": "",
+   "source": "녹색경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ob3MxVW9QWHdxMU8wVU0zdmJqSk1YaXQ4QjZHMVdDTHRBc2FkUTkxbkk3di1vLUZuRkhkcW1MQ2xVNTlRX1ZkdzA5dWxzZDVvdS1UeXRuLVJlczBFcV9VZnFMV0pXZmR4?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "[단독] 케이스톤, 필러제조사 ‘제이원글로벌’ 1420억에 인수 [시그널]",
+   "summary": "",
+   "source": "서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FU2tZd2xHOGVKR3kzallTb2JjdUFNcFg4dmFKTDNYRU8ySzRGZnBidVVhODJST1pJTFFiTlFmQWRKVzNnX0UzaG02eGVnRVYxTmfSAVNBVV95cUxOSThLb3BWYkwtVXdWS3NMLUxVSlB1cDc5RlpiTkZMdVZ4WFR0VnJoay0tVzlCQll1Rmw0RVltdVBVWktTYWE3N192djhRbXFZdmU3bw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "코오롱인더, IMM PE에 전자재료 사업 2200억 양도",
+   "summary": "",
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3WlMwN2QzMDNQTUI3Y0JQM1kzTXhYcUpXY0tMaFhwbVUxRmhwNFZUN1hzN0w4N1pTZVhEdEFrM0MyTjV0VEt0YnVELW9Pazg?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "IMM PE"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "반년 줄다리기 끝 전자소재 매각…코오롱인더, 비주력 떼고 체력 키울까",
+   "summary": "",
+   "source": "비즈워치",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44TnRoNVVicXhKQUd6Tlk1Vnpqd0F1QUxYQnBNeXp1M2ZnYXgyVzlBbWJRVnhDSzJqRW9saW5WRUxZNFRnWTlrenZwZVdqeUVCaXVFaHVhMDJadThhaHBsX190N1RCMTcyTXpUNw?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "코오롱인더스트리, 전자재료 사업 매각…고부가 소재에 역량 집중",
+   "summary": "",
+   "source": "비즈트리뷴",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9laHQxS2JIVTVGRl9XX2dnXy1GeDI3YkFCWDQ0eWdrbzYxZnpHbVNJVlZkSV9Fbm5EVmJqY0FxTE90c0lqbm92OU9mOG5lT2xBa2E1VGhlUnZyXzZaczl3VkduZ0hsM3R4ZVBLSm9oaGg?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "\"매년 이자만 1000억\"...코오롱인더, 전자재료 매각한 이유",
+   "summary": "",
+   "source": "한국금융신문",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95ZzE1LUk1QlpEejJ2NWM1bTVtY2xDbjJ5R2hNMHF4aFhOZUgycWltZ3ZDMDZlckRiY0ZFYnpxTEZmWXdFbE83ZVpQOUpfbUVLcWdpNWZ0LV81cG9uaGxMdzdZYTJTYzdHYkZCb3pPeHdxZXVSdUtzQXhTQzk?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "'선택과 집중' 코오롱인더, 전자재료 사업 2208억원에 매각 … mPPO·CPI 키운다",
+   "summary": "",
+   "source": "뉴데일리 경제",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTZTT3JKWHdicURpQVVKZGxkeDNoaTgwZTE1MDg5Wm9WY2llVkJaT0syaUM3MWlsTXdzd2VoV0I4eHVoVkFMY1cxUkpBU0xRcFRJTWpPWVhZRi04ZmZRM2lPeHFUNHdnZU5SM05ZamxlbEotdGZvZzlFQmxNQUthcdIBgAFBVV95cUxOSTZTT3JKWHdicURpQVVKZGxkeDNoaTgwZTE1MDg5Wm9WY2llVkJaT0syaUM3MWlsTXdzd2VoV0I4eHVoVkFMY1cxUkpBU0xRcFRJTWpPWVhZRi04ZmZRM2lPeHFUNHdnZU5SM05ZamxlbEotdGZvZzlFQmxNQUthcQ?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "키론 리얼 에스테이트, TPG가 지원하는 법인에 외래 진료 시설 포트폴리오 12억 달러에 매각 예정",
+   "summary": "",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTa0p6WGx5cDhkZGhFUzFQbUF0WDROYU41QlhpQUdzQmYtNXFDbEpFTUVBWTYxNEJ3NWYzU2FFX1N6aXpwckFpV1NzbWJYT1hrM0FVSUR3amp0VmpLbDZYaVpXb0g4ck5wS1RLM19iV1FrV01Wc0htVw?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [
+    "TPG"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "title": "지분 그대로인데 연결 제외…카카오·TPG 갈등에 달라진 지배구조",
+   "summary": "",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRXBOQ3N1SkRGTk1XWlRQUG5udWhHN1ZFeG5HZ0liZm1fUGxLajQzQjZJdG0wak0yejM5Z0RubnpnaWVGRjlhSWZUTjNTVTR3MDlveTVGUzV2c2ViTlZ4SmtNRTQzUFFJ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "TPG"
+   ],
    "auto": true
   },
   {
@@ -4313,718 +4993,6 @@
    "tags": [
     "신규 인수",
     "규제·리스크"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "신한금융 '손보 통합' 앞두고 인수합병 경험자 놓지 못했다 : 강병관 신한EZ손보 대표 적자 줄이며 통합 준비 병행",
-   "summary": "",
-   "source": "허프포스트코리아",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qSFIzLUJyUHpXaE9CdjZhNTB3NGZHQlBUbDVYU1lGQXBHam9jUFpyYUdwVnNBUTQ3VmR5a2Q0TUwwT1pnNkVYazNra00xN0hEa0JnV1lMRQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[단독] 8번째 매각 나선 KDB생명, 기업은행과 인수 단독협상",
-   "summary": "",
-   "source": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTFA2UHpYRVdZVFlVRHhheG05TkRCX29rdTFNT2ZZWFBMWFMzazBFX2JUUmZPZW9fVlYyaWVkV1ozNm82TnRCM0dMNXNPZjZ6QzQzTQ?oc=5",
-   "tags": [
-    "신규 인수",
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[마켓트래커] 태광산업, 케이조선 인수 난항에 8%대 급등…자대위 출범에 자사주 소각 기대감도",
-   "summary": "",
-   "source": "이코노미트리뷴",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LXzJJZ0VTSS00TGJfTXgyRkNEM0lIZk1zeGMwaTBPc2V3UGt6dUpnR1NBSmc2ZmRULXVrTnJIWlVaTTI4NTNRVE1Odl9DcllkWFJaTVBiNWlSQjMtd014cTF1aEg4djhHLUktVWVZNkswTFNSM2hJ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "인수합병 시장: 수십억 달러 규모의 거래를 통한 활성화를 기다리고 있다.",
-   "summary": "",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObHpnWjgtQ2c4THpWdUF3YkdmVTI0akdSVWRIN2d2OFh2Z3AwSHkxQV9ha1d5aTMtZTZQeE1YTUFmX2RhWFFfeDBaS3BRdjRkVThxX3lxV1d6Z0lYMXdmWlExNGoxeVVxVlJCaFZfeWdiX245ZWU3eV9UakQ1elRvVEhlajdLT2hvYUZNS2E4RU56Z09adlE?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융·佛나틱시스, 2.5억달러 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "중소기업신문",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yUWFLSDQ5Ylp4d0lINzNaX2J3OWdMS0kzV1Y5bGptVUlUZUp1TTVMZWhvOHNRYTR1UW9KM2NOZ3pGTmZuZnJVRC1nWG5LTlhYNjVicmEzZGxZSlAwZWdGYjJ4OFZiWi1NakdRVw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "센트로이드, 3.8조원에 테일러메이드 매각 본계약…F&F 결정만 남아",
-   "summary": "",
-   "source": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rd1ZzSjNiemROcFNEcWdyVGZEMmpUU0FOQ3VXYjlSUExyNEYzR2pOUEliYUk0dFhoSXRXYWNSWVY5clNDNmtfMWw4T0VCR2RmMF9pNw?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "F&F, 테일러메이드 우선매수권 검토, 2주 내 인수 결정 분수령",
-   "summary": "",
-   "source": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmtSUVFWVG82MUQ5V0N1LXlnX1FPd3dUTk9Odk9nVGhEOHg4YXJrUFAtUk5sQ2NnQVNoV2hyRUs2YW1DSHl6cjY1cE8wcUFXeGtGS1hjUEZwT2hSMGpIZE1kZko4OGV3RTd0Z3NfTnl2NUNFd1Fzc2ZUR0ZNZHU4MVF4Y0M4Rm94X1NhMXhpdURhSE5peEp5a1cyclJ0TmMxQUVV?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Brookfield, Eyewa 경영권 인수 협상 막바지…기업가치 약 7억 달러",
-   "summary": "",
-   "source": "Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJcFEtLWdTLTJaLXVYQnBOSUhhQUhGZFFzclAwX2JJcWQzMDVMTDhUWlIxRlRucmdFUUwtV1VuQzhMWVVtMWRMYU1RRDdDV0pTaWlURGZxeUZKdmlYZHhfUmpSYno5dDRubU9lZ2FxVkQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "스틱인베스트먼트, 1조 규모 'K스케일업 펀드' 결성",
-   "summary": "",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVTBsMFp5eUNpN3k0OGRxZXotaE9LemhEX2s5WmZDRDVnTkxOUURwb1hhcFhwNDcwcjQySzF3V0FLY3pvZldSejZjZDJWbzBfRzl2N3lrX2xDMUMwV1VpMkE2MWZtakhrWnVqX3JB0gFuQVVfeXFMTW9VMGwwWnl5Q2k3eTQ4ZHFlei1oT0t6aERfazlaZkNENWdOTE5RRHBvWGFwWHA0NzByNDJLMXdXQUtjem9mV1J6NmNkMlZvMF9HOXY3eWtfbEMxQzBXVWkyQTYxZm1qSGtadWpfckE?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "현대그룹 구한 ‘1세대 PEF’",
-   "summary": "",
-   "source": "헤럴드경제",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UM3lzbk1qY0MzRmc2Ujg0UXFGbk5SM0w3b3RwYWZndmZibUdpY09MTDFHRFBtb3hlMkhkVGN3WU9vSmdvS0RRZWRrMXRIc25WS1NKMjh3?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[테일러메이드 M&A] 센트로이드, 3.8조에 판다…美 엔트라다와 SPA 체결",
-   "summary": "",
-   "source": "딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16dDNiQ1AtU05ZamxMUDNTTDh3NG1vM2tBLXdFY3lSX01ZQjhfZ3hndTF3SHRXMENWMndKUzZqOFBvZ2RWbm16UG9BNVFiMXc?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "센트로이드 테일러메이드 28억5천만 달러 매각계약 체결, F&F 우선매수권 행사할 지 주목",
-   "summary": "",
-   "source": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xelVZbFFHdWE2S3pzX2l1Tjl3aVIwVDNacGhZQTFvWTZ0MGs4NndERjFhc2NJWkVnNkNuRno0alJWU2EyeW04ZV8taE5WcGRBSnZ6TC1hLUxyVFRERldGWVZxUGZCR0dhcGdJZlVGSzFZTWM?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "합병 공정가치·의무공개매수·상장폐지 요건…M&A 제도 개선 과제 한자리서 논의",
-   "summary": "",
-   "source": ":: 위즈경제 ::",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfN3VtUEx1MDQxVlpSbmNuWmN4TUVlYkJjeEppUGVWTGV2NkE2QTVISlFBZ2s1WjdhYzJwWEw2ZUx1TGFvQWRyRE8tR1Y0WjNvYVhEWQ?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "의무공개매수 50%안 본회의 앞둬…매수 범위 이견",
-   "summary": "",
-   "source": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BZzJzQ2luWVRZWUNhTkxjOHE4RTFfdkhKdElUaExpbUFzNHB3YXM0X2FHS2hOajZQVnotVHVQZ3FERXp6Y29GUnNCcTZaSFlhUHVv?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "의무공개매수 50%안 본회의 앞둬…매수 범위 이견 : 정책.지표",
-   "summary": "",
-   "source": "재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfR1hyVDJ4R3UxU2xaZVdqWHNrcTE1emZEY1IxYlM1RnhuNEUtTXVuRkw5M3BMZ1YtSnFIV1lCQUZGZVNXeTA5LVhPdw?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[키워드 시사경제]어디까지 의무공개매수?",
-   "summary": "",
-   "source": "생글생글",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsS1o1VjF1WEZEcURidUpaTGhzeE5RMmRQakZuZFd2eWVEeVlJUFNYMzNHQWt1WkF1bEtuUmVVSzNaY01SNjIwbHh0Q2RicWM4bUlzV0xyVWRUQW8?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "타이드스퀘어 30억 매각 후폭풍… 고려아연 투자 책임 공방",
-   "summary": "",
-   "source": "대한데일리",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNaktuRUdHYWtaLXZES2VIWGxrZjFNeTZDYldzeEh0N0tSQV9BamF0YnVKVDJyczBOSGZmb2drU0lfNC1Da2tITHJWNm5nOTY0LWczVGlDc01Gc3ZUU1ZjZXR2MDJGM1VvOUtz?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "\"국민성장펀드로 모험자본 공급↑… 회수시장 활성화해야\"-메리츠",
-   "summary": "",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSEtNamo5XzRwRERlS0hkckpwWDNVU01oTE1zZjFyYTZ5UUtXeUNOT1BoRkF3NEtYNjA5YWxyMFhqd1hQcmp1Rldyb00tdFM0Qm03RFo3cU1oMEt6aFNZQVJCSUJlNXdBVVItZmFR0gFuQVVfeXFMUG9IS01qajlfNHBERGVLSGRySnBYM1VTTWhMTXNmMXJhNnlRS1d5Q05PUGhGQXc0S1g2MDlhbHIwWGp3WFByanVGV3JvTS10UzRCbTdEWjdxTWgwS3poU1lBUkJJQmU1d0FVUi1mYVE?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리벤처 등 4개 VC, 국민성장펀드 1차결성 완료…국민연금 병행펀드 '임박'",
-   "summary": "",
-   "source": "넘버스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5acDdDS1d3QkRRUnJTampVNkc4RUV6aTVWNjc2TUtobDdVRzBwbS0yZmtxdjNhMmo3VlBzQlBqZGFYQmhCd0oydXdQLU1WZzctZ1otUUdkckphOHk5eUlSNW8weEoyYUZhd2lz?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 2.5억달러 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "뉴스포스트",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSTVLLWlCd3Z6aG5OdC1sSEpoMFlsWWc3bGhwc1ZWcXVHVFpENEd0UmxnUURkdWtMUExvdXN2V29yWEJuWkxMNVBqYTBtMXJyXzhDRzVFcHBrX2VtQVAzZGJFUF9GRFVqeHc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "프리미어파트너스, 큐리언트 다시 우군으로…동일 펀드 재투자 눈길",
-   "summary": "",
-   "source": "톱데일리",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03NjNicHZodTVCa1RwS2wzczQwZ2RBQVZVRUlCV3FnWDQ4eFpnYTdxYXRXbk95b3NlM0ZmU2tWZEN0ZGVqT19XTWlnUVJfV2to?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "프리미어파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "KKR 계열 주주, BrightView 주식 2,153만3,123주 주당 9.10달러에 매각",
-   "summary": "",
-   "source": "Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XSDh2WGtUOERpVWRxeHRTSUF1NklYZWNMTWFKa3EtUXNmajBNWjg0eGRtWUl3TW11QmxORWEzQjVtcEFLb0tKRXlTOXc2SlFJT0x1VHBmc2lLVnR2OWFtVV9jX2VESnVyVE9wcmFKNHM?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "KKR"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "스틱인베, 국민성장펀드 1조 결성…'스케일업 1호' 목표 2배",
-   "summary": "",
-   "source": "블로터",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNjB0cXp2dm1mRTNaN01aeE5QU0xQTW4xSm9uR25Xd25YUlF3d2NleVhKYlY4cTl5YlZ2TjI3R1JpSGI4bFlQa25VX3FqdEdJbm5VMDBza3F0cFdQYjY2NEpiU0pKUzVUdFZqa9IBbEFVX3lxTE1GNjB0cXp2dm1mRTNaN01aeE5QU0xQTW4xSm9uR25Xd25YUlF3d2NleVhKYlY4cTl5YlZ2TjI3R1JpSGI4bFlQa25VX3FqdEdJbm5VMDBza3F0cFdQYjY2NEpiU0pKUzVUdFZqaw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "운용역도 직접 40억 보태…스틱 ‘1조 펀드’에 실린 책임투자",
-   "summary": "",
-   "source": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1UcXJsQ2t0WGtIdlBjYkNiQ2ltX0g0Y3R2QlFFY1lsMWlLR19ldG1kQWZMc1JXcDV0U01XaDc3anBzOEtFdHc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대형 PE 등 접촉",
-   "summary": "",
-   "source": "인베스트조선",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ1hDRzRCZEFTVUgtWnFsLVZuV1dSVW9WOHdkUTRGbEh2X1RBTDAyeVV0M2xLVG9XZWpTTWE0eFhYd3Q3V01ONWx2SVNXeUdqU0Z5cEFkOTB1ak9uSVZHd2xoV2s2eTBXMDA4NHZVdktHZnprRmtCZzI0T3BvS3BqZjZLdw?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "웰투시인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
-   "summary": "",
-   "source": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S3E1dXdwbGhyR1l6cUxCc0ZMWklHeUlxZnBVbHRoVFFpQ2ZRRHFlTUNEaTFQVmpoY2RpOTcxazlBTlVkaUJPVUxDd2RKWmtsVHA4UVB2UDZkQQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "테일러메이드, 센트로이드-엔트라다 컨소시엄 매각 본계약 체결",
-   "summary": "",
-   "source": "인베스트조선",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjhaSEFvcXo0VXkxSWwyWHRuVnFzcS1aOVk0YzNac2xkcEJJczFpU1lhQlBfVWlsSGpySFpsNlM5dGFMd3B2Z2ozLS1hZXBCZW00Q1N3S1J2UEdQWU9jRmNzZEhzTjBZU3dwc2l5T2MtTUpPbkFmVUVSdW9QS0hZMjlWZw?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "F&F, 테일러메이드 매각 통보받아…3.8조 인수 여부 주목",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkJNS1I1enFLbVJWMVBOSWdlVEVITVktV3lBY044V3JUMGRscmltWElDOU9pRC1kR2dNdl9vQlVRWjIwMDktX2pvMVd6R1ZtalNSYjRURmdsR1hXMWpneGZZaXA2VkNjT21SOEZidkhuYmQ4OGtEZUdJb2FtSEdveQ?oc=5",
-   "tags": [
-    "신규 인수",
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "테일러메이드 새 주인 가린다…3.8조 매각 본계약",
-   "summary": "",
-   "source": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FOTNRdVFlSExVNTk2eXZBbFFQZkliM0JJZjRXYzBqeVBhc01IZEF2RGxJTWxiaDBoTjMwY2t4dHBIM2VDUnFlOTB3VlRHMjBUd0xxcEFMaU12a2lGQkxFYQ?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "F&F, 테일러메이드 매각 통지 받고 우선매수 검토",
-   "summary": "",
-   "source": "데일리바이트(DAILY BYTE)",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRFoxc3JjTGZNTDRLY3RKQVRLMDR0SEY5aXVhcjJGMlE3Tm1od1hwSGhmblBuSUZrOGg0OU83OVNGWjA3a3lfUV9ZUFc3YlcwUGxiVGViOC13NzdUY1gtZl9OLTVZaUVkQlA5ZkdNSU4zZUNSZlFBbENZa3NuU3J4VC1CcVhyZHZHb3Z0YzJCblZKajFlYmc?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "F&F, 센트로이드서 테일러메이드 매각 통지…우선매수권 검토",
-   "summary": "",
-   "source": "Dosya Haber",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BMnB3UjljWThFR3ZRZDBRZXNiV0xRNlQ2MjBVUXVzSk12QzJEVnpDcDhHRDVac0ZYMEhKckladmZDVFRBa3VQU3hJRmNHaHFxS0FIWHZsZWE3TldrZWNTQnhiN2w?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "센트로이드"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "JTBC 인수전 막 올랐다… OK금융 의향서 제출, CJ는 불참",
-   "summary": "",
-   "source": "Dosya Haber",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTE9VejJ1YnQyMWVsaHlVbzdpdVhZMUNXVEVWaklwcXdPLS1GY3lDblBrOURLVUlWcWhlajBLdGo5R2xWc1Y1UWJCZ3FOaHhwdXhpbG1jT2hfVXhWNnFHeExWVUN5Ym5DRHdjX3lqaw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE, 나틱시스와 3500억원 사모대출 펀드 조성",
-   "summary": "",
-   "source": "코리아리포트",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBZ1pGalpPMmt6WTRSczhFZF9naWhEMjZJemttdEt3XzVTaV9wSEkxQXJScno5Z1VIX2dZeFNaNlFEWmN2RDdBcWdnUXUtRkU5R0tzc2ZNWUV2UlBjT1Y2TTA4cHYzNUMzRnR1T213OVU?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE·나틱시스, 3500억 규모 '글로벌 사모대출 펀드 2호' 조성",
-   "summary": "",
-   "source": "FETV",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EODcxQ01ZQURFUmUzdEdQcHZWSVZ0RlhiNGN0RUZGODRJYkE0dkIwRnRtWFRfTFRYLVRCZUJ1RFdBWDJCdk95M1hLbU5xY2tFX3RHNmlRZmR5YktYLTFtZFFlQ0FGVGxk?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE, 나틱시스와 3500억 규모 글로벌 사모대출 2호 조성",
-   "summary": "",
-   "source": "뉴스락",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LQ2Q5MmtZMnN5UTgyZ0I4alpJT3c0ZnpCWHhNRnBIVzJDeS0zOWZocjRNRVNoODVzMmxXT2dJdnZOc012YlllcnVFMUtLY0JiU0hmdWdIUEVtWXRyMmx5Q1JpT2xuM1BveG53UA?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE, 나틱시스와 3500억원 규모 사모대출 펀드 조성",
-   "summary": "",
-   "source": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SX2ZPb29QVWFFZ1VoVTVqLXB1Q21xdVk0bGNkN0xFdENwbGRaSkFqTGkxQUtaU1RvQm9oUEJXNUFKRjYzanB6SEYyR0ltNm1Hc1lVVVlZT1F2dw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 3500억원 규모 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DM2dmR3R1ZXhQLTcxSHRqTEQwNzBNd194LXJQbGwtbDM2VTRHZUNOdWcyRUR0czk4dWNhOGpXYmh4ZGZFWWlPdU9QeWRCN3ZENHE2TGwxckxOSjB2WlJGX0FPNE4?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE·나틱시스, 2억5000만달러 규모 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "퍼블릭뉴스통신",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxVmQyRktUMVdWaUZHUzBCemRXMUpzYi1scW5ya2ppYjlCU3ZyaVdNc2FlUWJLV3RtX3RhY0xqYzh2NTh1dHpyZUFyeGNoNmZCby1vaTgteDh0blpYNHdlWUFmY0RFT0c0SWc0?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 3천500억원 규모 글로벌 사모대출 펀드 2호 조성",
-   "summary": "",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYlFJMEhoSG9RQVZBR0lHMzFzNG1ycWh2aEZRTXFISnZDZ2FVa1dFc1RtbVBQY2hFMldrcmQzaE9BZWxVNWpiQ1lYaXZ1UGlWRjh0X2xnQ3BGazDSAWBBVV95cUxPNnNKeU4xN2pQdzl3XzVOYnAyWlRNMGs0eEcwVEIyT19QVUtvdEpmM3lKZFlJcDdVZjJic1BVWXYzYlFFLVppRHZHUHhZZ3Nvb1NKQ2tJMVFFZ3g0SG1OdDY?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 글로벌 사모대출 2호 펀드 3500억원 규모 조성",
-   "summary": "",
-   "source": "더리포트",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41NFZPWEpjQm81blpqeEp2YjhERTdJQ2x4U3otMXFDWGZqdllNTFNQck5jb3pxdkxiZE5ZWm5sajNCT0VKQmEzMEhsd245clMtSzJJWGYzc0RBOG9sMUNOb19ScGdHaFV6b21xalJB?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE자산운용, 3,500억 원 규모 글로벌 사모대출 펀드 조성",
-   "summary": "",
-   "source": "글로벌뉴스통신GNA",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KUTVhOVFWQnNlUWJWQjlETC1NdkZUbmZBOFZZMDJPYXJnblZPTE9lQS1QQjVydzhqVjAtdHRIT2puVF9rQ0dkLW1NYjBRSXJzbGlNcnBMM1lrT1BXUXNIdE0yeUE3OGVkcHp0cV9CdTlHZ0x6?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 3500억 글로벌 사모대출 펀드 2호 조성",
-   "summary": "",
-   "source": "뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45Y2tSdWFHdHNTWXp0SGZ3S1hpb1hBeFhTenZqNDBPakowTG84eUI3OFVjbXRKSXF1MFlxYXlYYVVKYWJxQlJQeFF2RmxNNkhTVkVGQ0FCWUI2ZWo3elAxadIBeEFVX3lxTE85TnFNT3FHMVNzU0dNeGxVNTFCYnFXdlVrMjVKckdyc0RZZG9nbF84anN0RHk4QWNWTE9pYTZVODRha3p6N2d1Qjg2bjdyUDlubUMwdW9oa1EwN25QTmFCeXZ6bThDSEE2YmlJc1dOSUNQdVdZX0FtMQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 3500억원 글로벌 사모대출 2호 펀드 조성…엔·호주달러·파운드 투자 확대",
-   "summary": "",
-   "source": "녹색경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdFhRdDAyUkFfV1hEd0RRVkRfcWExZURwcjI2U2lnbWJWX2lxODRQYWh4aGdXN0E3OERmdVE4ejhlbkRPLWowWlNQS3BramR1cVhxa256ZFlpMFdqTEQ5b19OQ1N1X1E?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE운용, 나틱시스와 글로벌 사모대출 펀드 조성",
-   "summary": "",
-   "source": "SR타임스",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zalVFejJ0TmpyWHVQNHoxdU9HTWNmYlhJSm8xa3N3Qkd5U3REbFpPMGxMY3lvVVlVNEdJbEQ5S2h4ZlhVeG1mUm9xMkhlY25ZNV9yYUNkaGFqSWNWT0RBVS1tSlF2a0nSAWtBVV95cUxOLWRCZ2FlVWExLXJlWTdXc1padUNyVWV3TGtqT0JQck1ldGttbWVJNGJ2eHNXSVhWVmRkaVZpM25GSy1aTDVNUnZOdDZRLTN0NTZuS2xrVGhUVjUzd0VYSVR1cEMya2JLNHJucw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리은행·우리PE자산운용, 나틱시스와 2억5000만달러 펀드 조성",
-   "summary": "",
-   "source": "국제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXOVMzRzdHb1pGYlFZbDVXbE9BOFp0cmE3VTBaZS04OWFyMV9KUGlJcVZocE9yOE5reHdGS0ljeDFTcDFPMXdIM1FaVzNObnBSRllhRmNYUXdKZHFjcTY5aDgtREc5bUNaRExtTEZB?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "우리PE"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 3500억 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0RwX1duSU1NR3F0WjRuUm43RTc1TFc1cEpnbTk2Q2ZWYlJOYmxDNG42Nm1RSjJJajdnNzhRa20wVjktS0lua1E4TG8zZkNyb0Z6aS1oRUJWeTh2eTFXVUpleU5ORkNFTlRVLXU2TDFOYnhvZzdCNEo3VWp3c0ItNWpIMW4?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 글로벌 투자금융 확대…3500억원 규모 펀드 조성",
-   "summary": "",
-   "source": "브릿지경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4TFh5bTFRWlluOUtUYUEtQ2g0UEZnX21KWVFOUTZsRDBnWXBWX0luZDRkdldtN056bjd2SVJMVUhzNWpRdHEzdW44NjZrT2tuNm5tRFFad3ZjUQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 2억5000만달러 사모대출 펀드 추가 조성…투자 통화 다변화",
-   "summary": "",
-   "source": "비즈니스플러스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TVGk4d3kxSHdjZVRDTkdlc1ZvYlBJcWFkbURWcmdxR0lUdlJuOUZlZUx6N3VkczJvNEJyOEowVVVsYS1jMkppVm5EbEg0MlJZa0NvZ0hNamdlYnMybW85b2hEM2x4a2J2THZXOHBRbw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 3500억원 규모 사모대출 펀드 조성",
-   "summary": "",
-   "source": "PRESS9",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3aEppWjZFeVBEcUNfVzVFWFFOUHNsZjE1cHUwSU9tdjB3NFhpX0dISlNmLVNzOXBjS0NEc1pFcmsxN291aFJINGtzSkNCb0FQNTl2N2tSUFVkQjNZUWxzZm9nZ01ndw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 佛 나틱시스와 2.5억달러 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "스마트투데이",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DWXphRzVGTWRXZHdZZGVoaEdsLTVrZmJvLTlUdGhoaFcwZU42MjlRMGNDZjYyREd2cnZiNlZVNUVNeUdLYzdpMGs2d2ZzSzFxUUFLS2lLSFRVVFUzWFVV?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 2억 5000만달러 규모 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "일간투데이",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HR28wSXdjdFFrLVF4TmxZMmtTcEtkTV8yWk8tY1dkSVFQTVlUdHlSQ0FQZVYwWTRFRW9ocnY1c2hESVdEUjFhQWpwVVNUZ0hIcHJjN010ZU9HVmlZMVk4TjhGZTBlbDktVjcw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 2.5억 달러 2호 펀드 조성...우량 인프라·에너지 투자",
-   "summary": "",
-   "source": "뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyMEpYeXpaZHZlRVdBWkR1ZVVnaEtPeWhaLVBxVko2VWVFQlAyTnFUZ0NCcWNnaVAtd1BNb21IcHBkR3lvWU0tRWN5a3Z6TU1ZMHV2c1JiT0M0REhfdmxHSzBLN1Z2NEJjUFBJ0gFvQVVfeXFMUFZFay1wQ0daczlmYVJ3ZE92enhmV1hiV19RLS1hM3R6NWl2SElOZ3RxTnRyOVlsWU1ocEVJRGFHelJHSldWRDVuTUh0Zk9ONnZpdld6ZHR5aVQ1RnFobC1XVUc5ZElrRjNocW9rX0dZ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 2.5억달러 규모 2호 펀드 조성",
-   "summary": "",
-   "source": "논객닷컴",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWR2VDV2gxeUdWR3hsSjU3eEM4UkFtendBZzA3NHE3XzBCX1IwdUcxWDFqOEtQQ1lXeDNPa1hCWmY5elhTOS1wYXlvdHdHeW9BeVNoZEQyNTVfRHV6c3hnREQwYkFmaGQ40gFrQVVfeXFMUGVUcUYzUjNUSlJZbEYzVEkzVjhrM3JjSk1EZVdFSld2SURaZHd1Q2xnczRrSGdQS1RwRXlZanlRXzhMcjdyclZvTFZwV0l6ZGc0VHA5aVFWaU52RmRUdVEzQkljcTdfdEdHVTQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 3500억원 규모 글로벌 사모대출 펀드 조성",
-   "summary": "",
-   "source": "아시아투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mSktPR1o1U3VUeDNVeXlwQl8zazdDRFJ5d09xZWFkYWZhOWZNUW9zYjV6VWpQdUs2VzdWb3RDbl9iYkNZN1BKT180ZU9zRDFibnZ3a2I4WXlCcGMyUHJFT2dyZkpNRTlMWng2Z0dB?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 3500억 규모 글로벌 사모대출 2호 펀드 조성",
-   "summary": "",
-   "source": "메디컬투데이",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xejd0MWx0NUxYWXkzUTFzSDcyYjhXUUVwZ3B1V0FSVFlXaldORG9xcEliQkxsWGNIWjMxTFptdnhPNHBsVHo4QnFhcklTRnl2VURnMzM2OTRGTXZ6SnRkVmZYa29ocF9qQjl0Nw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "우리금융, 나틱시스와 글로벌 사모대출 2호 펀드 조성…규모 2억5000만 달러",
-   "summary": "",
-   "source": "펜앤마이크",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZR3ZwN1BBaG1TdlVYbVltWGFQOFVJcmhKQ180MkdKd1YxeEJWeEpzaDdWSTZfOVBGV3d1SVY1bEFTUEVNV2NldzVwRmUwZjVSdlZ2MEphMTZsR2ZZM0V6c21oeFZkQy1TaFFxYnk0c9IBb0FVX3lxTE9ZR3ZwN1BBaG1TdlVYbVltWGFQOFVJcmhKQ180MkdKd1YxeEJWeEpzaDdWSTZfOVBGV3d1SVY1bEFTUEVNV2NldzVwRmUwZjVSdlZ2MEphMTZsR2ZZM0V6c21oeFZkQy1TaFFxYnk0cw?oc=5",
-   "tags": [
-    "시장 동향"
    ],
    "pe": [],
    "auto": true
