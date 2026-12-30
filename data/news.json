@@ -1,6 +1,80 @@
 {
- "updated_at": "2026-12-29T13:12+09:00",
+ "updated_at": "2026-12-30T11:35+09:00",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "印尼 금융회사 인수 이어 키르기스스탄 진출 추진",
+   "summary": "",
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHExb2pHc3dPemU3aUswRUE1ZUVod2V2ZFRhQ3Z0c3U2dG0tLXlKQUVHWERZdTJUTEZsZ1NZaThiUDZMY19JOE52RERjel9JVlRCbHdhcWRfZHpMTDN1ZWtiUnlHdFRmTE10aUhCWUpTNFRUMUgxT1JwTGdKdG5BbVFCaV9IRzNhZzBWQ0t3?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "[2027 키워드-M&A] ‘총자산 53조’ 동양·ABL 통합법인 출범",
+   "summary": "",
+   "source": "FETV",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2MnlHdDA3MTdMZGtpS3JvQUNGZnRBcXNaQ1loOFBwb0hNcUpsLWFkMnlSVkpiUWYxd2tEN0RpQVdXWUFoSS1oanFYQmozMGFYbExHc2E3bnZwMm82a1Z2S0VHRlJxZmsy?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "[중국 특징주] 中 사모펀드 운용사 '파운틴베스트', 커피 브랜드 'M 스탠드' 경영권 인수",
+   "summary": "",
+   "source": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4TlJsaVpMMkx1ZkpDOE1UT1p4YnhzUkVieURLSjN0OE8wMWM4MXFmWEk1dGIzSkN6cklHUmxZaGpiZDZfYW5rT2FJQ0sxSEFUbXFSZFBROGdEdjNw?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "[디깅노트] 본느·씨싸이트의 M&A, 승계 특례의 사각지대",
+   "summary": "",
+   "source": "블로터",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WGtLOWtjd3dVYzFwYmxkdXlHalphS29PN2IyTDF6NDRTcVc5UERRY2hlSEhQNldwUThPNkpoRjBpREwtazJEOTI1RDJFeDFzaGtDR01kNVNsd29TaXdDcTVRcHRlRDdN0gFsQVVfeXFMTTNBazZyWU9VQVlEZkszTy01WExVbUVLc2R0OU13clN3YVdreElYbzhFT1VaV2V6WUs0UU1nMmVGME9WV1d6Rzl2NXBrSjcxWGQzTmVWZHRMTG5WX1ZveEVJanRaU0dBYjkzUEFW?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "국민성장펀드, 첨단전략산업에 34.7조 원 공급…연간 목표 초과 경제 재도약 견인",
+   "summary": "",
+   "source": "국민뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPalBDY1pBM0x4YzJCSkRRZTdpLU1Eb0tQQW5yTjlVdXc2X05meXowNjlRYk05OTNTMVp5S1g2OU1MTjhBc2k3b1ZR?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "'PE공룡' KKR도 고금리 부담…적정가치 9%↓[클릭 e종목]",
+   "summary": "",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GQ2k2UHBLdmh6VnRZa1p0S01rb0NZUExjRlYzQmdvWEdZeUZ6SGVLT3B1cWRwdHBKWC1vWTh2dUE3cEZPUDB5aXAtaTZkaGlFVHMybURVTTBSWDAzV1ROdQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "KKR"
+   ],
+   "auto": true
+  },
   {
    "date": "2026-12-29",
    "title": "[M&A 캘린더][12월 28~1월 3]\"반도체 호황 제발 이대로\"…IMM 에어퍼스트 더 쟁인다 : 네이버 블로그",
@@ -135,6 +209,290 @@
     "매각"
    ],
    "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "'M&A 큰손' 된 삼성…SK는 팔았다",
+   "summary": "",
+   "source": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85YVc0V2VFeUJpTG44eUxrZ2hjNkpyVHhJWG85bWNKdHJEOGN4ekxuVkFzckFoN1dVcWhLYUZnSUp0U0I3bHgycEF3MGtTbTF1bWFYWXR5M2paQQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "씨앤씨인터 주가 급락에 LP들 '한숨' …인수금융 신용보강 우려도",
+   "summary": "",
+   "source": "아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UNGJkZ0VKN0lWZWJ5QWF6eVZDa0dBd1U4U3RwaHQzZUo5dW9qSmlJeWlKVFF1Q0IwS3ZFeHg4eVh2dzRQYzVWNW1QM21qa2ZqSmlfNGlndHBvSW5tQnVkdA?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "카카오뱅크, M&A로 금융그룹 도약 시동",
+   "summary": "",
+   "source": "한스경제",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lbERxZmVfa1F2QlEtN3Z6LVItT1pLZ1p2d2tUWGJ5VThmeEdEdjI5ZFBtWkhtOEl1XzJSczQxV0VLdjRwQmhTeHdQRzJ3eXVYRDhfTEkxX1lxcmRpSjFORktWNGhIYWVjU05WbHVzMNIBb0FVX3lxTE9lbERxZmVfa1F2QlEtN3Z6LVItT1pLZ1p2d2tUWGJ5VThmeEdEdjI5ZFBtWkhtOEl1XzJSczQxV0VLdjRwQmhTeHdQRzJ3eXVYRDhfTEkxX1lxcmRpSjFORktWNGhIYWVjU05WbHVzMA?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "삼일PwC, M&A 재무·회계 2관왕…ECM 한투·DCM KB 1위",
+   "summary": "",
+   "source": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oZ3o0MXpfQ0tJb3E4T21wMkhXNm4yMWdtUU9IZlBaWXFEeFdoOEJtNldIOXdiQWh5UFhQX2lGWGRtMWVZVWcwREt2NjNVVHU1WVpjbERjR1lnUQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "[교보운용 홀로서기] 두 아들 상무 올린 신창재…물려줄 지분은 99.99% 담보",
+   "summary": "",
+   "source": "딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubVZmWGdtVzd4Q1k5NEpOX1Vyb0hIdElNT3F5TnR3Y2Yzd1N6X2plWml4YVV1RWJkVWVvVzA3dTRsQm15cml1dTh3eXQ5ZzA?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "외식업계 삼킨 사모펀드…성장 대가는 누가 치르나",
+   "summary": "",
+   "source": "매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxb19jS0lCZmxQOUpSZ3hiSFMyak04N0lFOGViTkpBTm5JcnFmZVMzQkdPWmJzank5RVNrWnVyaEFMY2dFb3NmdFA3SnRMMF9DcTVvTDJwU1R0RThhblRPWW9YR2Y?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "경영난·고령화·승계 부담에… M&A 시장 내몰린 중견기업",
+   "summary": "",
+   "source": "아시아투데이",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xcFB5Nk9INXpVRzR2M2d1ZDltbEprU2ZEYWRBYlZfdWxTMVJSaDQwLUtjVmlRaWZNVDlYVm8xMVg5YW9oWU9Sc2VRUXVyQXBXemlLUktTbTVzalhDWXFQMU1zUndqc2djbnJTcWtR?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "“내년 M&A, 선제적 구조조정·특수상황 딜 본격화”",
+   "summary": "",
+   "source": "헤럴드경제 미주판",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qdUUyVEd1SkJycVUtczFSSTUtbjlxQkZDRWFCNHVtSTdjSU9EdDk5MkVjR1hHc0NHUG5oSjY1VlhQbk1tREYtY2JpMXBVVUJObFR1bm9LOTc0c2NjdUd2QQ?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "터톤캐피탈 “에스텍 2차 공개매수 못 막으면 독립이사 사임해야”",
+   "summary": "",
+   "source": "글로벌이코노믹",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTnhXcTNHc09UQmFWNTZhQ1JpU1RsZ05WeFFlclY4OTlWUUVXaGJpWFcyRGh4MWpVbFRBS0Vkb0ZOcHM5bmpHTDFkbXV0TEFsRThSXzZpZmRaclU5bk1wUnhxdWF5M2M0aGZVS2pqU3JseUlLSi1CRUswOTgyM2dXWUtsVQ?oc=5",
+   "tags": [
+    "공개매수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "국민성장펀드 공급 목표 초과해 '35조 육박', 기관투자자 끌어들일 '회수경로 다양화'가 관건",
+   "summary": "",
+   "source": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tZXhhUEJKQUppY3pEQWtPdlNXYXVsczVSWFd5eERfWVR1cmxmemdBS21HZnU2ak5hbHhKcG44UWt5WXhBMjdVVy14UDBDa2RILWwxYnNOazZfQ3J5dE5jdjNXWmNsZURYaWtyZE5LbERkelE?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "국민성장펀드, 출범 첫 해 34.7조 지원···“직접투자 중소·중견 집중”",
+   "summary": "",
+   "source": "투데이코리아",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNi1VVFM1dVR3UGR3N1JMWWtHZkFyTm1JbmY4WnBJRXRwR3RkV2dpdGR2YVhXNWUwTDBydFFTeWE4dXhXVWhGY2tkb2FDdTBLOVVjc0M4cUZKNjZ4TGZORmtMZC1peGRhVzlXOXhWaHo?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "12월 화장품 수출 41% 급증… K뷰티 브랜드 M&A는 가격 시험대",
+   "summary": "",
+   "source": "S저널",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOYm52SzBJWFpPWE1tSHM0aF9YU2taUjhuNlBRWVQ5SW1aOWRuSWp4YS02SWRzaFFaVEtBQmhpc1J2bUd1Tlc3ZkFXbUs1WjgwdjBtS1RHNi13RkdkdFVPUzVJeXJNRFlObG55ckln?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "모빌리티 지분 57% 쥐고도 지배력 흔들… 1.5조 청구서",
+   "summary": "",
+   "source": "톱데일리",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBNjYtek1oMXd6R3UzWEhkTDJhbVpyQ2V4UEk2NVMtdmJqYU5WNS1zQ1R3NFFfMUNUX012ZHRrV1RMVWR3bWtSMXZZbDlrVkVs?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "EQT, Kakaku.com 인수가 재인상…Bain과 인수전 장기화",
+   "summary": "",
+   "source": "remio",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNXzhLWmpwZFh3QVdCcWJOQzdpV3V1ZXIweWxDSGhkYWNyZ3gxOXA1RkYxMjhjQzU0YkJNRlFZOHFkVDBhNHRnNVNOQzNDYjV0ODZ6YkZiQlVNY0JKQk11X2p6cG5BM1JVVEhfMzE4RHN1WDJqbVYtdXQtbUJwVS0yR1o1Y0s4Rm8?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [
+    "EQT"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+   "summary": "",
+   "source": "영남일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15QXNCMFhUNmFLaW9XYmN2c1JadU1Nc2FoZnROalpTODdLMXBreDdoQlQxS0NkeEYxWHRIT1AtaEVWN0dSSkliWm9mS3A4ZHhWTmNVdjJqajBQdUlLM1BSNkZQSk9qdmN3bndn?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "홈플러스, 경영진 기소에 \"깊은 유감…매각 차질 없어야\"",
+   "summary": "",
+   "source": "프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SeFFDS0VOTVZIcnc2Y1BGSnZ6b29NZGcxRDFoY3BBRW9UN2hhRl9ORUR2Xzgwc2sxQ3k2b19JZGlrRnBBNTJmUjhnSmhXU25qVC1DcERvWkRQaWc4TF9MMTRwN0xkWjVPMV9Fcg?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "홈플러스 \"MBK 임원진 불구속 기소 유감...M&A·정상화 집중\"",
+   "summary": "",
+   "source": "글로벌경제신문",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzV21kVnJtalUyYm1RYUxtYUxJZGpNNjJlNHRtcnRCM2ZVclBCRWV6NFBvOVRwcEYtRkV0aTVOemNwYTM3eDRHUThSLVRSSi1lbVVTcW9zQ3FEdmJibDhlSG9VZnlkdE9WMDdmX9IBcEFVX3lxTE1HWVRwdHZyX3FKTndxVTh5SzdEOHNxNHMtemV4cFUyYkVHbm1ULU1vTXB3Y0I2MFFQNGFoblBSQUNGRVpJVncwT0JDN3ZVaW5mWmQzUTN0UGp0dWFmNGRLRm5sREVIeDl5VTluMnFhSDc?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "MBK파트너스"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "홈플러스, 임직원·법인 기소에 유감…\"매각·정상화 차질 없어야\"",
+   "summary": "",
+   "source": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jMXY0VFFhX3lNY0d4c1BmYzhRVnIxU3ZldGxjOVYwajltaXd0LWF3SGFNVUUwRXhmVjU3c01XeTdhLVl4VXdrWnFDTFBnRTNmT3lLNm1R?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "김병주 불기소·MBK 경영진 재판행…홈플러스 “M&A 차질 없어야”",
+   "summary": "",
+   "source": "한국금융신문",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02WWU5MVc4SkFPbWtxbnVuS2dYbWNrTzctcmdwSHYxNll0aDQxVG8yRUM3UF9WbHhSb2lTWlhqbzFWZjRlZWdybGpZa3VvQjVyVk45NjJvZ3ZWOXpiaElqSEtNYm1LQWVWaVBBQ1BmQnBSSFN2ZjJBTFpSc0k?oc=5",
+   "tags": [
+    "시장 동향"
+   ],
+   "pe": [
+    "MBK파트너스"
+   ],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "매각 갈림길 선 홈플러스…법인 기소에 유감, 경영 정상화 의지",
+   "summary": "",
+   "source": "더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UeTRSTUhWSzk1cEJJTy0zM1BRTHNqaVpqcGRVU2NnZ2MwcjlGUm9BMnl2YkN0Zm9GNy1TcklWYTRodFp6eE1iejlzR2FGcFV5RUtjSFJLd1A?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "홈플러스, 공소청 기소에 “깊은 유감…매각·경영 정상화 차질 없어야”",
+   "summary": "",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMkptUDlEX0h1SHM1dlhYTUFoWkROZ0pocExTVGdxN2FPUHk2dmxTeTQ1NTdYSzRhV3o0N0x5WlE1c1kxMjVQbTJpOFNTM3Q1V000MlppLXd3WVNxV19YSjc4V2lLMkktU19BanplcUJES2tjcEZlcDFLYmRRZmZNeQ?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "홈플러스 법인·관계자 7명 기소…매각·정상화 변수",
+   "summary": "",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQQWFaTnZ2R185MXBxMWxMdUQzTHk2dzMzVDl5RDlianIwak8tOXFNQWJsWDdwbE15dVg1a25hSW5LOE5mQjY2cFFHUQ?oc=5",
+   "tags": [
+    "매각"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "title": "김병주 회장 불기소에 한숨 돌린 MBK, 신규 펀드레이징 앞두고 남은 과제는",
+   "summary": "",
+   "source": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FX3FXa1N4cTBhWmhOMzlMLW5ibFNKamt6N0M5OFllTVo3MVF6ZDIwYnZjaTMtclFiTHVYSTg5SWVmV1hfWWs3QmFsMHNoT1ZUcE1DanVmZmxFY3oxcy1hMWhheno?oc=5",
+   "tags": [
+    "펀드레이징"
+   ],
+   "pe": [
+    "MBK파트너스"
+   ],
    "auto": true
   },
   {
@@ -304,6 +662,54 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IMUhaX29mWDg3LWpTUmFaalhwTWZIOUVrcFd1bjJ3WjF6Y2szOFVQWTNwbnI5VU5rdUROanJiM2J4M3VSS3lkZWJSOA?oc=5",
    "tags": [
     "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "\"日미쓰이스미토모, 인도 대형은행 인수 방침…약 11조원 이상 투입\"",
+   "summary": "",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10WFlkQmotS3Y4WTJwRnY0MVBhTmhTTnB1SkJ6Q2pEb0l4RDAwOFBmQTUzS0tiTXRQMEFIYnppdERmRmw4MGd0NHR0MlVrVEdOVDVRM2JmLXYwdmtEdElacTEyUUI3U2pWOG83Q3QxU2c1WlU4ZXJwedIBeEFVX3lxTE10WFlkQmotS3Y4WTJwRnY0MVBhTmhTTnB1SkJ6Q2pEb0l4RDAwOFBmQTUzS0tiTXRQMEFIYnppdERmRmw4MGd0NHR0MlVrVEdOVDVRM2JmLXYwdmtEdElacTEyUUI3U2pWOG83Q3QxU2c1WlU4ZXJweQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "CJ, 중앙일보 지분 36% 인수…27년 만에 범삼성가로",
+   "summary": "",
+   "source": "포쓰저널",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qQmdIMFRUMjk2bE1GSDYzWHE2V2pKMmpUYU93VUtoNF82T0dHaE1FaVlQUmkxSGxWbDNwczhza0taSDFTa0piVTdfUVN3d1lsbENWSm9wWVVBbHQySFlvZ2ZTZWY?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "VF, ‘슈프림’ 21억 달러에 인수",
+   "summary": "",
+   "source": "패션포스트",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV3VMLUtUejlSbExrcnR3Z3hlRlFWaG5EWUlHd2NBekVyT2RqT0JhQ1BaeXZzRGxSbUhEZnV6RElpWW9tYTF5N2t6cExvb1NOUlJTNXRac2pFdlpwYS00SDF3aDBxU3BHbUpwR1Fqa0dwVTU0TEc1TG9pb2VTcThnYjRwaWx1QQ?oc=5",
+   "tags": [
+    "신규 인수"
+   ],
+   "pe": [],
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "title": "[현장] 대동, 회생 심문서 \"자율 구조조정 기간 내 M&A 성사시키겠다\"",
+   "summary": "",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JejludWhCa3BUNzN3U2c3OE5ub3pDQnFBOXlqU21tRVNxQ2d6NWRXQVdBbFFtTWgtVS1fSm13VDZrNnJveTJ1SVdLcUtuZXM2YVAtMDdmSkJKQm9zOTE3WdIBeEFVX3lxTFBzMkptNExHTVRNdnRYdENQOHBXdzU5ZVZfVW5YRjNSdzhYRU9Rc1lZb1NZVUd3ZEhZRHplR2VzaXVJQjQ1QmZEYmNLTDNzQ1lnN3BSZUE5VmxKeld5Z0tNNjV0a3lYMld3dHlEd3c2RnlrNWVHUkR4aQ?oc=5",
+   "tags": [
+    "시장 동향"
    ],
    "pe": [],
    "auto": true
@@ -4559,427 +4965,6 @@
     "공개매수"
    ],
    "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "OK금융 부당지원 의혹 심의 앞당겨져…예별손보 인수 승인 일정 변수",
-   "summary": "",
-   "source": "스페셜경제",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDNGI5ZXVEYUhvd0Ywcy1iRnB0VXBOeFlhSUhHelVIcFlYX0NJZkRBVmJXVC0yN1hBVC05VWw1SmR3ckdjM0NsZ3ctU0FnTUFDUXcyMGowMERvRm1UQXZPMVpsVU5lVENxd3dFbQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "“지배권 프리미엄 독식 깨졌다”…유수홀딩스 공개매수, ‘주주평등’ 이정표 : 알파경제TV",
-   "summary": "",
-   "source": "알파경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BUm5CMGJ4dW9yTm96VzkzUzFmR2NiUWtrSlc1VllQWXZCbFlfbmZkbjZKQUZyQ2Z5T2xROGduTzF4ck5HZGpJTUQ1UVROZGJ0OEtRbzlnV3lYX29KMkxxMjlBV21Id0k2MlpIN2d3?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "아시아 사모펀드, 상장사 인수에 526억 달러∙∙∙왜 증시 밖으로 데려가나",
-   "summary": "",
-   "source": "한국M&A경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucFlDUzBUZVpYRWx3OEZIQWxSQ2JPYTFDeENyd2dXWk1BT29QdktrSl9uNFMxbm5ld0Itd2JWOFp2MFZDVW5BcXZyUGtWTW9aZWRKOFV5YkdUMG5GZ1M4MFg2dm90TnY0bnc?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "168兆 사모펀드 시장…이철민 VIG 대표, 20년 밸류업 기록 '한 권에'",
-   "summary": "",
-   "source": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcjgweEdnTEJzOTN3ajhPUHVzU1dlZkVxV2R6U3FWbTVoZXZMMDZEWERQaGl3dGIyQjdyQ2tQUzFPbjFLeVcwWU8yWUdwaFg5c2k2emtzX0NGQQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "VIG파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "[취재후일담] 키움이 인수하면 문학동네는 망가질까",
-   "summary": "",
-   "source": "아시아투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IcnZ4b2VEWjhKTHJLdkQ5VGhWVXpsOUtUWWw5bnlnM1NoTm5LY3BYdkd1ZnBSUlhNc3NIYXNMVmZ2dXk2OEYtcTJhRldZck5Obmh2MENaWFFNM2RDcHB2TEdZWC1qR0xFMThLZGlR?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "여성 노동자는 임금 차별, 사모펀드는 370억 배당…크린토피아에 투자한 국민연금의 책임투자는",
-   "summary": "",
-   "source": "https://www.ppss.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJYkFYemxyR3pUaldvUklId2JqVGJ1bENELWNqZk1tZTJfWVd5MWhUNHJkLTV6RVd5dVJUSGI1YV9GTnRaX2ttZkxKb2tEaGd1OEFqRWpYb2c0Q1dHNXBaajFSQkM?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "'일본에서 돈 벌어 보자'…PE가 바다 건너 투자하는 까닭은",
-   "summary": "",
-   "source": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xeExoWUhsUVNFTlhnVFdYckJzWnBVbi1aTDdoMkZabVhrOVhUMGtRQ252dmZxaXNnay1DaEJnVk1HMVpjcVZ5andYZE5oejFfRVl5YklNakZCMFBrX2NoUg?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "공개매수 양도세 면제 추진…내년 '배당세' 폭탄엔 무방비",
-   "summary": "",
-   "source": "한국신용신문",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55WnBRTGhlLWxDRFBhU1p2QTFoa2RjcHFrcThtdFRCTml0dVl1RnVxUjF5VkdQYVBpN25Qd0trOGh5UlVNNkVYSk5aVlRUbFNxYUxTMHFKNEpCYWRueWFRZVJIRkF6d2FmZjYw?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "'응모율 0.02%' 에스텍 공개매수 완패…행동주의펀드 \"3자 매각\" 압박까지",
-   "summary": "",
-   "source": "Daum",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqbkN4Ui1Qa2k2aHpVQnZlTHk2YjFIRzBVeHVFNnJpd3FPY3RpZGZiaUgyTjkyQ3dyNzhQLV9wREZaTzJHMXc?oc=5",
-   "tags": [
-    "공개매수",
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "웃돈 줘도 안 판다…에스텍 공개매수가 적정성 논란",
-   "summary": "",
-   "source": "에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rYWJlY1F2eThGWnpsSlNTQm9rV2lKR083eFhwSGx6WndUemhxTGpnaU5xTzlrNkpSNmEzcXFESmJhNmdjWnVZdkx1YUt5VXJDTEJIT1R6dEhrd1E?oc=5",
-   "tags": [
-    "공개매수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베스트먼트, '데이터센터' 이온에 첫 스케일업 펀드 투자",
-   "summary": "",
-   "source": "SBS Biz",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zRjlmWEc2bG5TVzZnU3VHLWJkVm5Gd2FiR2t2M1NyNXNFSzZqR2h1Vm5mZ3RWM1Y5M2xZREgycTR3SkZndk5YTDBJY3AzZ18zWUtn0gFYQVVfeXFMUFFlOWhOcjVnRVQzV2kwTDhPUGg0T2hYaUxBcm9Xa2l6a09HWXlvM3Y0MDFVbHRhZmVHcFBFQjc3WFVqcjJYaGlpUVlmeENjQ1lEZWdjMjBIWQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "일본·호주, 아시아 사모펀드 시장 회복 주도…상장기업 인수 5년 만에 최대 전망",
-   "summary": "",
-   "source": "뉴스워커",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MOE92NTM3YkhfbjVucUdHbGFwSEZGSGdqRXc3U3BESm8yUmlVVUkxc0pYWFk5Y0t1MW5fVjRVZk14eVpLQVFOX1VVOXhrV0ZiYnRGdGQzeUdBNnl1M3JFSW9jeG1UaG54UmxIM2JFNWjSAXRBVV95cUxOYWttVjNNM0otOEI0dmpSYlZLVVlOeEpxcktpajd2TGE4OWRfWEVHRDUtLXFjaVo3MEdUU1V5WlZNZ0IzZFVnbEJnTDRtbEdCbkg4ZnltY2FCeHJYWHNwQjV6SmQ2UzRDVEpYY1JrZTZkdG5RWQ?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "[국민성장펀드 리뷰] 블라인드 펀드부터 국민참여형까지…운용사 새 먹거리",
-   "summary": "",
-   "source": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhV2NadHlfanBwWjBqSTdsSUthVUZOODBLeTZjSmxYZnQ0REkyaHBDMGhndVphWkstSThaZ2JYUjF1aTM5ZU1VLXpJWHRIaUZsSDZ6UWFiY01TRmZjOVJoQXg0Q1NKc0ZlejA3NzdNZm0?oc=5",
-   "tags": [
-    "펀드레이징"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "에이치PE, 나이스그룹 12년 인연…아이티엠반도체 '믿을맨' 등판",
-   "summary": "",
-   "source": "톱데일리",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WWmRYNGhIYzhqWGFERWs3UVNNRDBad1d2aHQtZ1Fsa1NtRWp1S2xMR2lScEZzd3dWR0xmS28tTnRCVEFWNFFIZzBUcmxmRDdm?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "이철민 VIG대표, '사모펀드 밸류업의 비밀' 발간",
-   "summary": "",
-   "source": "뉴스톱",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZckhPX0VRbEVhaEN6WkhJWmxzYTllODRsb0trU1FEOTdMRjl6TTM3OGNQcGc0SnR6bDJ1eTQwQjQ4d2tLOHA3N0xnVEFBdzRWX282Z2hLT0JyTzQza2c?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "VIG파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "[에어프레미아 M&A] 매매 흔드는 25살 오너 2세…회장 공백에 의사결정 변수",
-   "summary": "",
-   "source": "딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ObXI3ZGNWR2lMMzhydGxkdWlSdnFOU0hBamhuNW1KR0Vxdm5BM19BZm1qeDkyU3VuYjBEbUVWbll0dF94VlJaUHlZbUNITVU?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "[신간]사모펀드의 기업가치 제고 공식…20년 투자 노하우 담았다",
-   "summary": "",
-   "source": "이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0J2am5oLXpKR0Q0MlNldkdEamxIYmVCejR1cHFyZGVsR25lS1lyZERZOU96Q1Z6OFZtT0k2Z0hmeEFZbENXaUlVOVNuRGVPdEpIWGZtbktqNE5uTGZldWwzRFVGam5qWkF5ZXAzZXI3V0JqemY2SWFNb3JUazQ3eg?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베, 스케일업펀드 첫 투자…'데이터센터' 이온에 700억원",
-   "summary": "",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43VS1fNFZkODBGUUpMUGREcDhVMjlhZlFoMzF6dVdCeWNWU1dHZUZIQmtmVkVwN1hmc3E5RGRYdVhqSDNOWWFTbEtTZTFCcW5NWVNDUEFZazYtbEE?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베스트, 1조 스케일업 펀드 마수걸이…이온에 700억 투자",
-   "summary": "",
-   "source": "톱데일리",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Kbkl0cVhCQnB1VmgxOC16UlRteUdBLUJLa2p6S2R1bnRCOUxuZ0pOc1dwejUyb29nYW1vRVRVOWNjNXR1LV95cnhCWUsxZ2ot?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱, 이온에 700억 투자…케이스케일업 펀드 '첫 집행'",
-   "summary": "",
-   "source": "블로터",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UTzJWZEMzWmlrcUwwNjlpSENqY0dFeWhIelJSYUFUdlpnUVdPLVhqYVFSQk1RYk5UeU9PQjd1X04zbkc4ZGRTTlJZemNCZ3JLNW1sTXVzZVNyeDk1dEMxRDRSc185ODdD0gFsQVVfeXFMTk9sVDJmWjYwV0ZpcU5zS2ZSRnpGRHNuZ2hhRTUyMzk4VnB4aXJqMFBnU2hwcVB2TFBmVk90ZXQxdEVGb19VNDVqZVhSOWc5OWZfV1QxVk56UkFFTnVQWjhTOTZBLWJMX08wTXJN?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베스트, 1조 펀드 마수걸이…AI 데이터센터 핵심 ‘이온’에 700억 베팅",
-   "summary": "",
-   "source": "뉴스톱",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94bU9RYWVXazhRQnhPV1pqZGdDSXFZa3MwWjJ2LXRXM3ZLNjRHT0JteEVzRjkxSm1EbHZBOE5Ld0NkNVhFVzAxMTRnMHc5NjVXQ2YwZ0JWek9WejdmZ3c?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베, AI 데이터센터 솔루션 기업 이온에 700억 투자…스케일업 펀드 첫 집행",
-   "summary": "",
-   "source": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92MWx4VktSNXF2dWttM1RoTEl0UFQ4YXI5aGl1dWNSTkZIaVd0c0RuOHRvbUVNRkVGWHVWNnNwZHExdklLSWZ6MU5ybjBFVEMxUjRFXw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베 1兆 국민성장펀드, 첫 투자처는 데이터센터社 이온 [시그널]",
-   "summary": "",
-   "source": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxT1NnbUlGajNjaGdfYllST2llZWhDbUl4VmtVVVRzUWpTTjJzVUlWaWV4NkVNbHBncW1Vb2Jocmtvc290MDBsX3p6X0szUGlFZ1UyZTRYdGZLNGpmb0xJ0gFTQVVfeXFMTldqdUJva2prX1pjOER1VlFrclNZVDBXVV9tYmNZUHBfaWZOREl5aENvRU1nLTNhMV9JbEpETGdzSU9GdEQ1UncxVHJOR1JPRGRwMFk?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱, 1조 국민성장펀드 첫 투자처 ‘이온’ 낙점…700억 투입",
-   "summary": "",
-   "source": "헤럴드경제",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Vm1yN2RHZ2xSaGdkTUROQ1BRTVFhbmRkaGVPZFNSdmJYRFY4bEFMRVVNMFFJS2x2YnZZWjFYZmJaUDdadjc2dGdTcnNnYXJVTTJvX2dYaw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "스틱인베, 1조 펀드 첫 투자처는 ‘AI 데이터센터’ 이온…700억 투입",
-   "summary": "",
-   "source": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGFqa0I1RlVfb2UzR3ZZaHZnVlJlM3k2WEp2MkwzUlhfSnF5UThneExUSVdKRkl6QTVQSHlwU3ExemxjNUU5UGxhcEdPYm1pRW9qZ29oRDV3dGhLZVRwUEtNU2NoNEFOeEZreWg0djVrSFg5NUZpTTBkSWpVMlRXa0hVaG9udWtK0gGcAUFVX3lxTE1BVmZzTEpvU2lzSThScW5Mc0ttTUx4b3c1Tmlfc0VJaWR5dlFMU2QybGN6WW9RZzAwZDR1X2Q4aWxYUEtJaHpTbU9vaUVCcXdqTElmNFJtcHZiZFRHTTNXUU1nWUNlNmE2QVJMQU5SX1NsS0RCLVJJNmw1UzNQdzk5UEdnclNZM2QybXFSMWp6OU1VUU1rMWJKRG1rWQ?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "스틱인베스트먼트"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "[카카오모빌리티 M&A] 오너 사법리스크 챙기다가…카카오 알짜 모빌리티 뺏겼다",
-   "summary": "",
-   "source": "딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13blFhTXB2TGQ3eTl6dUkwZzdOc3FNN01OclZKdkJWZkJyc2xVYzB6VGtPUjN0dER6M0RjbTRUM0NjVmdVM0NrbXNTUGljVmc?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "대형병원 납품업체 줄매각 … 의료유통 M&A 판 커진다",
-   "summary": "",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaURHZHMzLWNUZWdLUnkxeW9SR1AxY0FZaFpsbjk0eFFtZU81YlgyMlV5REZsQ1hPanZTOEtibFpCTDRWdXVheW01UFNXd3ZwbHc?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "사우디 국부펀드, EA·새비게임즈그룹 통합 공식화…'새비 엔터테인먼트' 출범",
-   "summary": "",
-   "source": "파이낸셜포스트",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82Mi1DcWRCaW10bHNjbDYydDRnLTVHQm5jNVB2X1B0TXZLNE9KOGNXUGpmMjMzRDdkY2N6MlZwTFpQM2ZfNTdLT0l0YnlseldvdURjdEttbW1xS2tHSHJYZ0RKMFF5UjZRTzNKU19MQmxfSjBh?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "EA 삼킨 사우디 국부펀드, 새비엔터로 편입 추진",
-   "summary": "",
-   "source": "데일리게임",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBObzBuLXduWUIwT1ZNMWY0YjJlLTRuRXRyV04xT3h0NTV0VTl3OHJHZ1FTcjZXS3NKRmVCM1IzN1FGakZaeFZIUVpnNWFEX3A0eDBKMzdDMWw3R2dzU05CTGlVdWZ6TF9DbFBvTDlhMEVFU0VPSHJWNDI1bw?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "550억달러 EA 인수 후속 재편… 사우디 PIF, 게임·엔터 통합 조직 출범",
-   "summary": "",
-   "source": "IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3V2M0VHkwZkJUMWFXamZYTE5PcXpxWGRaZFV3OTU4cEZhQkVjbnlKVm41RW1lUlZhX3NoM2dCelV1QXpHcUVHVEFWRk5DN0tvVkNYOHZaSk5QdHhacE56d015Sl9YM2JCVG5CQzVST2HSAXRBVV95cUxObVdlYVJ6cnIzYkVyTE1HUnZ2ck5FTnJPNXNjblRNT09fb19xd2gtR1JNSjVDNnNoVXktM3FzWUtMVmxldGRMSVdpMUdxTnU3bjYxdFV5NWVwdkhtanhLU1dBekNDMzFtaXhYRF8tUV9GMTB4Tw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "MBK파트너스, \"롯데카드 매각 불발 보도는 사실무근\" 반박",
-   "summary": "",
-   "source": "메디컬투데이",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WMk50UGxNZW1VN0dBZ1FRWl9KUnNDZzZoQjA3bVFaNjlEcnRRcXprY1ZXU3Nld3NwQVNNUkc4ZWFJYzhzSVlpOFRnSHd4eHd3YVpXa016M0xIaEtWYmhOdXByUjJWREQxNHVHWg?oc=5",
-   "tags": [
-    "매각"
-   ],
-   "pe": [
-    "MBK파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "영풍·MBK “원아시아·이그니오, 펀드 투자·해외 M&A 가장한 고려아연 자금 사적 유용”",
-   "summary": "",
-   "source": "테크월드",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUDhvRlJDSGV6Vy02bmFCam4ycGRWaHBGUGswTDdGN1pNVVg5YVAzSjFnY2M5cGtFZGhLZTRXdjMzV3ZkQkRDUXlOVDZkS1l6VVJwMzZCRVVuNk9NNE9UWWRyYUxjVHJI?oc=5",
-   "tags": [
-    "시장 동향"
-   ],
-   "pe": [
-    "MBK파트너스"
-   ],
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "고려아연 MBK·영풍에 \"여론전 중단해야\" : 이그니오 인수·원아시아 펀드 투자 의혹 반박",
-   "summary": "",
-   "source": "허프포스트코리아",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TNUNVclZTeEFzWHZUYTY4aGJlVmVVdEh1Um1xWGN4Q0RwUGZSUDUyS2FxWVVTVXcweTlwdlhVYjVXOGlEa05MTE91dWt2WC1kTzFZV0Qxaw?oc=5",
-   "tags": [
-    "신규 인수"
-   ],
-   "pe": [
-    "MBK파트너스"
-   ],
    "auto": true
   }
  ]
